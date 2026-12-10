@@ -232,7 +232,7 @@ String? phoneField(String? v) {
 String? emailField(String? v) =>
     RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$').hasMatch(v?.trim() ?? '') ? null : 'Email tidak valid';
 
-String? passwordField(String? v) => (v?.length ?? 0) >= 8 ? null : 'Minimal 8 karakter';
+String? passwordField(String? v) => (v?.length ?? 0) >= 6 ? null : 'Minimal 6 karakter';
 
 class LabeledField extends StatelessWidget {
   const LabeledField(
@@ -629,16 +629,20 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Atur ulang kata sandi')),
-    body: Form(
-      key: _form,
-      child: PageList(
-        children: [
-          const Text(
-            'Masukkan nomor dan email akunmu. Keduanya harus cocok dengan data di perangkat ini.',
-            style: TextStyle(color: AppColors.muted),
-          ),
+  Widget build(BuildContext context) {
+    final remote = AppScope.of(context).remote;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Atur ulang kata sandi')),
+      body: Form(
+        key: _form,
+        child: PageList(
+          children: [
+            Text(
+              remote
+                  ? 'Masukkan nomor dan email akunmu untuk memverifikasi pengaturan ulang sandi di server.'
+                  : 'Masukkan nomor dan email akunmu. Keduanya harus cocok dengan data di perangkat ini.',
+              style: const TextStyle(color: AppColors.muted),
+            ),
           const SizedBox(height: 16),
           LabeledField(
             'Nomor WhatsApp',
@@ -683,5 +687,6 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
         ],
       ),
     ),
-  );
+    );
+  }
 }

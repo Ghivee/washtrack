@@ -64,48 +64,53 @@ class TermsScreen extends StatelessWidget {
   const TermsScreen({super.key});
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Ketentuan dan privasi')),
-    body: const PageList(
-      children: [
-        Panel(
-          child: Text(
-            'Draf. Teks ini perlu ditinjau pengelola outlet sebelum aplikasi dipakai pelanggan.\n\n'
-            'Layanan: berat ditentukan dari timbangan kasir. Pesanan bisa dibatalkan sebelum dijemput atau ditimbang. '
-            'Kosongkan saku sebelum menyerahkan cucian.\n\n'
-            'Data: nama, nomor HP, email, alamat kos, pesanan, dan foto bukti disimpan hanya di perangkat ini. '
-            'Aplikasi tidak punya server dan tidak mengirim data pesanan. Data keluar dari perangkat saat kamu membuka WhatsApp, peta, telepon, atau membagikan nota. '
-            'Pemindai QR memakai Google ML Kit, yang dapat mengirim data diagnostik ke Google.',
+  Widget build(BuildContext context) {
+    final remote = AppScope.of(context).remote;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Ketentuan dan privasi')),
+      body: PageList(
+        children: [
+          Panel(
+            child: Text(
+              'Draf. Teks ini perlu ditinjau pengelola outlet sebelum aplikasi dipakai pelanggan.\n\n'
+              'Layanan: berat ditentukan dari timbangan kasir. Pesanan bisa dibatalkan sebelum dijemput atau ditimbang. '
+              'Kosongkan saku sebelum menyerahkan cucian.\n\n'
+              '${remote ? 'Data: nama, nomor HP, email, alamat kos, pesanan, dan foto bukti disimpan di server WashTrack serta disinkronkan secara aman dengan token (juga disimpan sementara di perangkat untuk mode offline). Data keluar ke pihak ketiga saat kamu membuka WhatsApp, peta, telepon, atau membagikan nota. ' : 'Data: nama, nomor HP, email, alamat kos, pesanan, dan foto bukti disimpan hanya di perangkat ini. Aplikasi tidak punya server dan tidak mengirim data pesanan. Data keluar dari perangkat saat kamu membuka WhatsApp, peta, telepon, atau membagikan nota. '}'
+              'Pemindai QR memakai Google ML Kit, yang dapat mengirim data diagnostik ke Google.',
+            ),
           ),
-        ),
-      ],
-    ),
-  );
+        ],
+      ),
+    );
+  }
 }
 
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Tentang WashTrack')),
-    body: const PageList(
-      children: [
-        SizedBox(height: 16),
-        Center(child: Mascot(size: 96)),
-        SizedBox(height: 16),
-        Center(child: Wordmark(size: 26)),
-        Center(child: Text('Versi $appVersion')),
-        SizedBox(height: 16),
-        Panel(
-          child: Text(
-            'Pelacakan laundry kampus untuk mahasiswa, kasir, kurir, dan pemilik outlet. '
-            'Versi ini menyimpan data di perangkat, sehingga keempat peran berbagi data pada satu ponsel.',
+  Widget build(BuildContext context) {
+    final remote = AppScope.of(context).remote;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Tentang WashTrack')),
+      body: PageList(
+        children: [
+          const SizedBox(height: 16),
+          const Center(child: Mascot(size: 96)),
+          const SizedBox(height: 16),
+          const Center(child: Wordmark(size: 26)),
+          const Center(child: Text('Versi $appVersion')),
+          const SizedBox(height: 16),
+          Panel(
+            child: Text(
+              'Pelacakan laundry kampus untuk mahasiswa, kasir, kurir, dan pemilik outlet. '
+              '${remote ? 'Aplikasi terhubung ke server WashTrack secara real-time dengan dukungan antrean offline.' : 'Versi ini menyimpan data di perangkat, sehingga keempat peran berbagi data pada satu ponsel.'}',
+            ),
           ),
-        ),
-      ],
-    ),
-  );
+        ],
+      ),
+    );
+  }
 }
 
 class NotificationsPage extends StatefulWidget {
@@ -297,10 +302,15 @@ class ProfilePage extends StatelessWidget {
         ),
         OutlinedButton.icon(
           onPressed: () async {
+            final msg = !store.remote
+                ? 'Data tetap tersimpan di perangkat.'
+                : store.pendingSync > 0
+                ? 'Masih ada ${store.pendingSync} perubahan yang belum terkirim ke server dan akan hilang jika keluar sekarang.'
+                : 'Sesi di server akan diakhiri dan cache di perangkat dibersihkan.';
             if (await confirm(
               context,
               title: 'Keluar dari akun?',
-              message: 'Data tetap tersimpan di perangkat.',
+              message: msg,
               action: 'Keluar',
             )) {
               await store.logout();

@@ -6,8 +6,8 @@ Semua berkas dibuat 10 Desember 2026 di mesin penyusunan (macOS arm64, Flutter 3
 |---|---|
 | `server-test.txt` | `npm test` di `server/`: 44 uji, 44 lulus, 0 gagal |
 | `flutter-analyze.txt` | `flutter analyze`: 28 info, 0 error, 0 warning |
-| `flutter-test.txt` | `flutter test` penuh: 84 lulus, 36 gagal (golden, selisih anti-aliasing) |
-| `flutter-test-tanpa-golden.txt` | `flutter test --exclude-tags shot`: 84 dari 84 lulus |
+| `flutter-test.txt` | `flutter test` penuh (awal v3): 84 lulus, 36 gagal (golden, selisih anti-aliasing) |
+| `flutter-test-tanpa-golden.txt` | `flutter test --exclude-tags shot`: 119 dari 119 lulus (setelah pemisahan tag `contrast`) |
 | `flutter-build.txt` | `flutter build apk --release --dart-define=API_URL=...`: APK 72,5 MB |
 | `web-e2e-lokal.txt` | 15 dari 15 uji browser lintas empat peran di `http://localhost:8080` |
 | `api-client-check.txt` | 9 dari 9 uji klien Dart terhadap server nyata |

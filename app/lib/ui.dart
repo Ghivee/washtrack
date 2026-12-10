@@ -368,8 +368,17 @@ Future<String?> pickPhoto(BuildContext context) async {
   );
   if (source == null) return null;
   try {
-    final file = await ImagePicker().pickImage(source: source, maxWidth: 1600, imageQuality: 80);
+    final file = await ImagePicker().pickImage(
+      source: source,
+      maxWidth: 1280,
+      maxHeight: 1280,
+      imageQuality: 78,
+    );
     if (file == null) return null;
+    if (await File(file.path).length() > 2 * 1024 * 1024) {
+      if (context.mounted) toast(context, 'Foto terlalu besar (maksimal 2 MB).');
+      return null;
+    }
     final dir = await getApplicationDocumentsDirectory();
     final path = '${dir.path}/foto_${DateTime.now().millisecondsSinceEpoch}.jpg';
     await File(file.path).copy(path);
