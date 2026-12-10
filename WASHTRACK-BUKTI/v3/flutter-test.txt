@@ -16,1244 +16,152 @@ Helvetica has no Unicode support see https://github.com/DavBfr/dart_pdf/wiki/Fon
 00:00 +6: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
 00:00 +7: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
 00:00 +8: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:00 +8: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: onboarding: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/onboarding.png": Pixel test failed, 0.04%, 487px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:00 +8 -1: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:00 +8 -1: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: onboarding: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: onboarding: tampil
-  
-00:00 +9 -1: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:01 +10 -1: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:01 +11 -1: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: login: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/login.png": Pixel test failed, 0.07%, 986px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:01 +11 -2: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
-00:01 +11 -2: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: login: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: login: tampil
-  
-00:01 +12 -2: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
-00:01 +13 -2: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
-00:01 +13 -2: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: register: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/register.png": Pixel test failed, 0.13%, 1722px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:01 +13 -3: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
-00:01 +13 -3: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: register: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: register: tampil
-  
-00:01 +14 -3: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: register: layar kecil dan teks besar tanpa overflow
-00:02 +15 -3: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +16 -3: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +16 -3: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: forgot: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/forgot.png": Pixel test failed, 0.07%, 861px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:02 +16 -4: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +16 -4: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: forgot: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: forgot: tampil
-  
-00:02 +17 -4: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +18 -4: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +19 -4: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: splash: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/splash.png": Pixel test failed, 0.01%, 153px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:02 +19 -5: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:02 +19 -5: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: splash: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: splash: tampil
-  
-00:02 +20 -5: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +20 -5: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Beranda: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/student_Beranda.png": Pixel test failed, 0.12%, 1604px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:03 +20 -6: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +20 -6: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Beranda: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: student_Beranda: tampil
-  
-00:03 +21 -6: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +22 -6: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Beranda: kontras dan target sentuh
-00:03 +23 -6: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +23 -6: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Pesanan: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/student_Pesanan.png": Pixel test failed, 0.05%, 701px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:03 +23 -7: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +23 -7: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Pesanan: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: student_Pesanan: tampil
-  
-00:03 +24 -7: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Pesanan: layar kecil dan teks besar tanpa overflow
-00:03 +25 -7: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Pesanan: kontras dan target sentuh
-00:03 +26 -7: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Notifikasi: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/student_Notifikasi.png": Pixel test failed, 0.07%, 954px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:04 +26 -8: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Notifikasi: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: student_Notifikasi: tampil
-  
-00:04 +26 -8: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Notifikasi: layar kecil dan teks besar tanpa overflow
-00:04 +27 -8: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Notifikasi: kontras dan target sentuh
-00:04 +28 -8: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/student_Profil.png": Pixel test failed, 0.08%, 1035px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:04 +28 -9: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: student_Profil: tampil
-  
-00:04 +28 -9: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: layar kecil dan teks besar tanpa overflow
-00:04 +29 -9: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: kontras dan target sentuh
-00:04 +30 -9: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_create: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/student_create.png": Pixel test failed, 0.14%, 1843px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:04 +30 -10: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_create: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: student_create: tampil
-  
-00:04 +30 -10: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_create: layar kecil dan teks besar tanpa overflow
-00:04 +31 -10: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_create: kontras dan target sentuh
-00:04 +32 -10: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_track: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/student_track.png": Pixel test failed, 0.15%, 2003px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:05 +32 -11: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_track: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: student_track: tampil
-  
-00:05 +32 -11: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_track: layar kecil dan teks besar tanpa overflow
-00:05 +33 -11: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_track: kontras dan target sentuh
-00:05 +34 -11: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/student_pay.png": Pixel test failed, 0.07%, 879px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:05 +34 -12: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: student_pay: tampil
-  
-00:05 +34 -12: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: layar kecil dan teks besar tanpa overflow
-00:05 +35 -12: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: kontras dan target sentuh
-00:05 +36 -12: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: receipt: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/receipt.png": Pixel test failed, 0.07%, 961px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:05 +36 -13: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: receipt: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: receipt: tampil
-  
-00:05 +36 -13: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: receipt: layar kecil dan teks besar tanpa overflow
-00:05 +37 -13: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: receipt: kontras dan target sentuh
-00:05 +38 -13: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: points: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/points.png": Pixel test failed, 0.05%, 669px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:06 +38 -14: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: points: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: points: tampil
-  
-00:06 +38 -14: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: points: layar kecil dan teks besar tanpa overflow
-00:06 +39 -14: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: points: kontras dan target sentuh
-00:06 +40 -14: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/edit_profile.png": Pixel test failed, 0.09%, 1197px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:06 +40 -15: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: edit_profile: tampil
-  
-00:06 +40 -15: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: layar kecil dan teks besar tanpa overflow
-00:06 +41 -15: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: kontras dan target sentuh
-00:06 +42 -15: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/faq.png": Pixel test failed, 0.06%, 744px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:06 +42 -16: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: faq: tampil
-  
-00:06 +42 -16: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: layar kecil dan teks besar tanpa overflow
-00:06 +43 -16: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: kontras dan target sentuh
-00:06 +44 -16: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/terms.png": Pixel test failed, 0.15%, 1939px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:07 +44 -17: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: terms: tampil
-  
-00:07 +44 -17: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: layar kecil dan teks besar tanpa overflow
-00:07 +45 -17: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: kontras dan target sentuh
-00:07 +46 -17: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/about.png": Pixel test failed, 0.17%, 2205px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:07 +46 -18: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: about: tampil
-  
-00:07 +46 -18: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: layar kecil dan teks besar tanpa overflow
-00:07 +47 -18: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: kontras dan target sentuh
-00:07 +48 -18: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_Antrean.png": Pixel test failed, 0.13%, 1732px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:07 +48 -19: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_Antrean: tampil
-  
-00:07 +48 -19: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: layar kecil dan teks besar tanpa overflow
-00:07 +49 -19: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: kontras dan target sentuh
-00:07 +50 -19: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_Input.png": Pixel test failed, 0.12%, 1517px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:07 +50 -20: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_Input: tampil
-  
-00:07 +50 -20: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: layar kecil dan teks besar tanpa overflow
-00:08 +51 -20: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: kontras dan target sentuh
-00:08 +52 -20: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_Bayar.png": Pixel test failed, 0.11%, 1490px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:08 +52 -21: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_Bayar: tampil
-  
-00:08 +52 -21: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: layar kecil dan teks besar tanpa overflow
-00:08 +53 -21: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: kontras dan target sentuh
-00:08 +54 -21: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_Profil.png": Pixel test failed, 0.07%, 884px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:08 +54 -22: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_Profil: tampil
-  
-00:08 +54 -22: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: layar kecil dan teks besar tanpa overflow
-00:08 +55 -22: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: kontras dan target sentuh
-00:08 +56 -22: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_weigh.png": Pixel test failed, 0.11%, 1458px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:09 +56 -23: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_weigh: tampil
-  
-00:09 +56 -23: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: layar kecil dan teks besar tanpa overflow
-00:09 +57 -23: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: kontras dan target sentuh
-00:09 +58 -23: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_process.png": Pixel test failed, 0.08%, 1053px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:09 +58 -24: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_process: tampil
-  
-00:09 +58 -24: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: layar kecil dan teks besar tanpa overflow
-00:09 +59 -24: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: kontras dan target sentuh
-00:09 +60 -24: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_ready.png": Pixel test failed, 0.10%, 1381px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:09 +60 -25: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_ready: tampil
-  
-00:09 +60 -25: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: layar kecil dan teks besar tanpa overflow
-00:09 +61 -25: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: kontras dan target sentuh
-00:09 +62 -25: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_verify.png": Pixel test failed, 0.08%, 1055px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:09 +62 -26: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_verify: tampil
-  
-00:09 +62 -26: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: layar kecil dan teks besar tanpa overflow
-00:10 +63 -26: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: kontras dan target sentuh
-00:10 +64 -26: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/cashier_label.png": Pixel test failed, 0.05%, 633px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:10 +64 -27: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: cashier_label: tampil
-  
-00:10 +64 -27: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: layar kecil dan teks besar tanpa overflow
-00:10 +65 -27: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: kontras dan target sentuh
-00:10 +66 -27: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/machines.png": Pixel test failed, 0.08%, 1063px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:10 +66 -28: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: machines: tampil
-  
-00:10 +66 -28: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: layar kecil dan teks besar tanpa overflow
-00:10 +67 -28: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: kontras dan target sentuh
-00:10 +68 -28: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/courier_Jemput.png": Pixel test failed, 0.15%, 1914px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:10 +68 -29: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: courier_Jemput: tampil
-  
-00:10 +68 -29: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: layar kecil dan teks besar tanpa overflow
-00:10 +69 -29: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: kontras dan target sentuh
-00:10 +70 -29: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/courier_Antar.png": Pixel test failed, 0.10%, 1345px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:11 +70 -30: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: courier_Antar: tampil
-  
-00:11 +70 -30: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: layar kecil dan teks besar tanpa overflow
-00:11 +71 -30: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: kontras dan target sentuh
-00:11 +72 -30: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/courier_Riwayat.png": Pixel test failed, 0.11%, 1456px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:11 +72 -31: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: courier_Riwayat: tampil
-  
-00:11 +72 -31: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: layar kecil dan teks besar tanpa overflow
-00:11 +73 -31: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: kontras dan target sentuh
-00:11 +74 -31: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/courier_pickup.png": Pixel test failed, 0.07%, 937px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:11 +74 -32: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: courier_pickup: tampil
-  
-00:11 +74 -32: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: layar kecil dan teks besar tanpa overflow
-00:11 +75 -32: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: kontras dan target sentuh
-00:11 +76 -32: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/courier_delivery.png": Pixel test failed, 0.10%, 1282px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:12 +76 -33: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: courier_delivery: tampil
-  
-00:12 +76 -33: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: layar kecil dan teks besar tanpa overflow
-00:12 +77 -33: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: kontras dan target sentuh
-00:12 +78 -33: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/owner_Dasbor.png": Pixel test failed, 0.10%, 1256px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:12 +78 -34: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: owner_Dasbor: tampil
-  
-00:12 +78 -34: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: layar kecil dan teks besar tanpa overflow
-00:12 +79 -34: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: kontras dan target sentuh
-00:12 +80 -34: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/owner_Laporan.png": Pixel test failed, 0.10%, 1343px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:12 +80 -35: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: owner_Laporan: tampil
-  
-00:12 +80 -35: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: layar kecil dan teks besar tanpa overflow
-00:12 +81 -35: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: kontras dan target sentuh
-00:12 +82 -35: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: tampil
-══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
-The following assertion was thrown while running async test code:
-Golden "shots/owner_prices.png": Pixel test failed, 0.06%, 842px diff detected.
-Failure feedback can be found at /Users/febriandoni/Ghifar/Washtrack/app/test/failures
-
-When the exception was thrown, this was the stack:
-#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
-<asynchronous suspension>
-#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:123:32)
-<asynchronous suspension>
-<asynchronous suspension>
-#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
-<asynchronous suspension>
-<asynchronous suspension>
-#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
-<asynchronous suspension>
-#6      main.<anonymous closure> (file:///Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart:137:7)
-<asynchronous suspension>
-#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
-<asynchronous suspension>
-#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
-<asynchronous suspension>
-<asynchronous suspension>
-(elided 3 frames from dart:async and package:stack_trace)
-
-The exception was caught asynchronously.
-════════════════════════════════════════════════════════════════════════════════════════════════════
-00:13 +82 -36: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: tampil [E]
-  Test failed. See exception logs above.
-  The test description was: owner_prices: tampil
-  
-00:13 +82 -36: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: layar kecil dan teks besar tanpa overflow
-00:13 +83 -36: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: kontras dan target sentuh
-00:13 +84 -36: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: (tearDownAll)
-00:13 +84 -36: Some tests failed.
-
-Failing tests:
-  /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: tampil
-  /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: tampil
-  /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: tampil
-  /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: tampil
-  ... and 32 more
+00:00 +9: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:00 +10: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:00 +11: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:00 +12: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:00 +13: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:01 +14: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:01 +15: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: login: layar kecil dan teks besar tanpa overflow
+00:01 +16: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
+00:01 +17: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
+00:01 +18: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
+00:01 +19: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
+00:01 +20: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
+00:01 +21: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
+00:01 +22: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: register: kontras
+00:01 +23: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +24: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +25: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +26: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +27: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +28: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +29: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +30: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +31: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Beranda: layar kecil dan teks besar tanpa overflow
+00:01 +32: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +33: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +34: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +35: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +36: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +37: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +38: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +39: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Notifikasi: tampil
+00:02 +40: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +41: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +42: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +43: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +44: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: tampil
+00:02 +45: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: layar kecil dan teks besar tanpa overflow
+00:02 +46: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: target sentuh
+00:02 +47: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: kontras
+00:02 +48: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_create: tampil
+00:02 +49: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_create: layar kecil dan teks besar tanpa overflow
+00:02 +50: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_create: target sentuh
+00:03 +51: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_create: kontras
+00:03 +52: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_track: tampil
+00:03 +53: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_track: layar kecil dan teks besar tanpa overflow
+00:03 +54: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_track: target sentuh
+00:03 +55: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_track: kontras
+00:03 +56: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: tampil
+00:03 +57: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: layar kecil dan teks besar tanpa overflow
+00:03 +58: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: target sentuh
+00:03 +59: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: kontras
+00:03 +60: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: receipt: tampil
+00:03 +61: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: receipt: layar kecil dan teks besar tanpa overflow
+00:03 +62: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: receipt: target sentuh
+00:03 +63: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: receipt: kontras
+00:03 +64: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: points: tampil
+00:03 +65: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: points: layar kecil dan teks besar tanpa overflow
+00:03 +66: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: points: target sentuh
+00:03 +67: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: points: kontras
+00:03 +68: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: tampil
+00:03 +69: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: layar kecil dan teks besar tanpa overflow
+00:03 +70: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: target sentuh
+00:03 +71: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: kontras
+00:03 +72: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: tampil
+00:03 +73: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: layar kecil dan teks besar tanpa overflow
+00:03 +74: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: target sentuh
+00:03 +75: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: kontras
+00:03 +76: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: tampil
+00:03 +77: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: layar kecil dan teks besar tanpa overflow
+00:04 +78: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: target sentuh
+00:04 +79: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: kontras
+00:04 +80: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: tampil
+00:04 +81: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: layar kecil dan teks besar tanpa overflow
+00:04 +82: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: target sentuh
+00:04 +83: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: kontras
+00:04 +84: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: tampil
+00:04 +85: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: layar kecil dan teks besar tanpa overflow
+00:04 +86: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: target sentuh
+00:04 +87: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: kontras
+00:04 +88: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: tampil
+00:04 +89: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: layar kecil dan teks besar tanpa overflow
+00:04 +90: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: target sentuh
+00:04 +91: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: kontras
+00:04 +92: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: tampil
+00:04 +93: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: layar kecil dan teks besar tanpa overflow
+00:04 +94: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: target sentuh
+00:04 +95: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: kontras
+00:04 +96: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: tampil
+00:04 +97: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: layar kecil dan teks besar tanpa overflow
+00:05 +98: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: target sentuh
+00:05 +99: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: kontras
+00:05 +100: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: tampil
+00:05 +101: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: layar kecil dan teks besar tanpa overflow
+00:05 +102: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: target sentuh
+00:05 +103: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: kontras
+00:05 +104: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: tampil
+00:05 +105: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: layar kecil dan teks besar tanpa overflow
+00:05 +106: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: target sentuh
+00:05 +107: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: kontras
+00:05 +108: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: tampil
+00:05 +109: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: layar kecil dan teks besar tanpa overflow
+00:05 +110: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: target sentuh
+00:05 +111: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: kontras
+00:05 +112: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: tampil
+00:05 +113: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: layar kecil dan teks besar tanpa overflow
+00:05 +114: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: target sentuh
+00:05 +115: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: kontras
+00:05 +116: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: tampil
+00:05 +117: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: layar kecil dan teks besar tanpa overflow
+00:05 +118: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: target sentuh
+00:05 +119: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: kontras
+00:05 +120: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: tampil
+00:05 +121: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: layar kecil dan teks besar tanpa overflow
+00:05 +122: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: target sentuh
+00:05 +123: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: kontras
+00:05 +124: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: tampil
+00:05 +125: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: layar kecil dan teks besar tanpa overflow
+00:06 +126: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: target sentuh
+00:06 +127: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: kontras
+00:06 +128: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: tampil
+00:06 +129: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: layar kecil dan teks besar tanpa overflow
+00:06 +130: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: target sentuh
+00:06 +131: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: kontras
+00:06 +132: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: tampil
+00:06 +133: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: layar kecil dan teks besar tanpa overflow
+00:06 +134: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: target sentuh
+00:06 +135: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: kontras
+00:06 +136: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: tampil
+00:06 +137: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: layar kecil dan teks besar tanpa overflow
+00:06 +138: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: target sentuh
+00:06 +139: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: kontras
+00:06 +140: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: tampil
+00:06 +141: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: layar kecil dan teks besar tanpa overflow
+00:06 +142: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: target sentuh
+00:06 +143: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: kontras
+00:06 +144: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: tampil
+00:06 +145: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: layar kecil dan teks besar tanpa overflow
+00:06 +146: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: target sentuh
+00:06 +147: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: kontras
+00:06 +148: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: tampil
+00:07 +149: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: layar kecil dan teks besar tanpa overflow
+00:07 +150: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: target sentuh
+00:07 +151: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: kontras
+00:07 +152: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: tampil
+00:07 +153: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: layar kecil dan teks besar tanpa overflow
+00:07 +154: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: target sentuh
+00:07 +155: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: kontras
+00:07 +156: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: (tearDownAll)
+00:07 +156: All tests passed!

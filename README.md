@@ -50,9 +50,10 @@ Setelah URL publik ada:
 | Uji server (`cd server && npm test`) | 44 dari 44 lulus |
 | Uji browser (`e2e/web_e2e.py`, Chrome) | 15 dari 15 lulus di lokal |
 | `flutter analyze` | 0 error, 0 warning, 28 info |
-| `flutter test` | 119 lulus, 36 gagal (semua golden; selisih anti-aliasing 0,01–0,15%) |
-| `flutter test --exclude-tags shot` | 119 dari 119 lulus (termasuk target sentuh dan kontras WCAG AA) |
-| `flutter test --exclude-tags shot,contrast` | 84 dari 84 lulus (CI Linux) |
+| `flutter test` | 156 dari 156 lulus (120 non-golden + 36 golden; 0 gagal) |
+| `flutter test --exclude-tags shot` | 120 dari 120 lulus (termasuk target sentuh dan kontras WCAG AA) |
+| `flutter test --exclude-tags shot,contrast` | 85 dari 85 lulus (CI Linux) |
+| Uji perilaku emulator (`BB-01`–`BB-52`) | 49 butir (55 asersi) lulus, 0 gagal; 3 butir hardware/eksternal (`BB-44`, `BB-51`, `BB-52`) tidak diuji |
 | Klien Dart dan antrean offline | 9/9 dan 9/9 lulus terhadap server nyata |
 | APK 3.0.0 | 72,5 MB, versionName `3.0.0`, INTERNET + CAMERA, `API_URL` tertanam |
 | APK di emulator API 36 | Login pertama dan muat data dari server publik berhasil |

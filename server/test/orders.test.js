@@ -108,9 +108,10 @@ test('BB-21/22/23/24 mesin: wajib kosong, durasi tersimpan, deterjen 0,03 L/kg',
   err(await t.cashier.post(`/api/orders/${b.id}/advance`, { machineId: 'd3' }), 422, 'Pilih pengering yang sedang kosong.');
 });
 
-test('BB-25 penambahan deterjen: 0 dan 501 ditolak, 1 diterima', async () => {
+test('BB-25 penambahan deterjen: 0, 0.5, dan 501 ditolak, 1 diterima', async () => {
   const b = (await t.cashier.get('/api/sync')).body.detergentLiters;
   err(await t.cashier.post('/api/outlet/detergent', { liters: 0 }), 422, 'Isi 1 sampai 500 liter.');
+  err(await t.cashier.post('/api/outlet/detergent', { liters: 0.5 }), 422, 'Isi 1 sampai 500 liter.');
   err(await t.cashier.post('/api/outlet/detergent', { liters: 501 }), 422, 'Isi 1 sampai 500 liter.');
   const ok = await t.cashier.post('/api/outlet/detergent', { liters: 1 });
   assert.equal(ok.body.detergentLiters, b + 1);

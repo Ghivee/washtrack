@@ -1,7 +1,7 @@
 == APK 3.0.0 (terhubung ke Railway permanen) ==
--rw-r--r--@ 1 febriandoni  staff  72483318 Dec 10 14:00 dist/WashTrack-3.0.0-semua-hp.apk
+-rw-r--r--@ 1 febriandoni  staff  72483318 Dec 10 14:24 dist/WashTrack-3.0.0-semua-hp.apk
 byte=72483318
-edddd193462e6afc8db363e047c4c34c629745656348195c64bce29ac27db9b0  dist/WashTrack-3.0.0-semua-hp.apk
+d3763eb5d6e244fdc1cd6a5a1cc817aaa604cea12ef4df3ace6ce4b8bdb72d5e  dist/WashTrack-3.0.0-semua-hp.apk
 
 == badging ==
 package: name='id.washtrack.washtrack' versionCode='1' versionName='3.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'

@@ -851,7 +851,7 @@ class Store extends ChangeNotifier {
   }
 
   void addDetergent(double liters) {
-    _require(liters > 0 && liters <= 500, 'Isi 1 sampai 500 liter.');
+    _require(liters >= 1 && liters <= 500, 'Isi 1 sampai 500 liter.');
     data.detergentLiters += liters;
     _push('POST', '/api/outlet/detergent', body: {'liters': liters});
     _commit();

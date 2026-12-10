@@ -141,4 +141,39 @@ void main() {
     expect(s.profit, s.revenue - s.spent);
     expect(reportCsv(s).split('\n').length, s.paid.length + 1);
   });
+
+  test('batas berat dan penambahan deterjen divalidasi', () async {
+    await as('aulia@contoh.test');
+    final o1 = store.createOrder(
+      service: ServiceType.reguler,
+      perfume: Perfume.sakura,
+      note: '',
+      courierPickup: false,
+      courierDelivery: false,
+    );
+    final o2 = store.createOrder(
+      service: ServiceType.reguler,
+      perfume: Perfume.sakura,
+      note: '',
+      courierPickup: false,
+      courierDelivery: false,
+    );
+
+    await as('kasir@contoh.test');
+    expect(() => store.weigh(o1, 0.4), throwsA(isA<ActionError>()));
+    expect(() => store.weigh(o1, 51), throwsA(isA<ActionError>()));
+    store.weigh(o1, 0.5);
+    expect(o1.stage, Stage.diterima);
+
+    store.weigh(o2, 50);
+    expect(o2.stage, Stage.diterima);
+
+    final before = store.data.detergentLiters;
+    for (final invalid in [0.0, 0.5, 501.0]) {
+      expect(() => store.addDetergent(invalid), throwsA(isA<ActionError>()));
+    }
+    store.addDetergent(1);
+    store.addDetergent(500);
+    expect(store.data.detergentLiters, before + 501);
+  });
 }

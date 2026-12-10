@@ -1,0 +1,140 @@
+Resolving dependencies...
+Downloading packages...
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  cupertino_ui 1.1.7 (1.1.8 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.12.0 (1.13.0 available)
+  petitparser 7.1.0 (7.3.0 available)
+  qr 3.0.3 (4.0.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  url_launcher_windows 3.1.6 (3.1.7 available)
+  uuid 4.6.0 (4.7.0 available)
+  vector_math 2.4.3 (2.4.4 available)
+  xml 7.1.0 (7.2.0 available)
+Got dependencies!
+12 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleDebug'...                             12.3s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...          365ms
+I/flutter ( 5933): The Dart VM service is listening on http://127.0.0.1:41255/d1waknTZ08o=/
+D/FlutterRenderer( 5933): Width is zero. 0,0
+D/FlutterRenderer( 5933): Width is zero. 0,0
+D/FlutterJNI( 5933): Sending viewport metrics to the engine.
+D/FlutterJNI( 5933): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:63831/PvLSAbfxJvM=/
+VMServiceFlutterDriver: Isolate found with number: 2836505108332075
+VMServiceFlutterDriver: Isolate 2836505108332075 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 5933): 00:00 +0: verifikasi aturan bisnis
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController( 5933): hide(ime(), fromIme=false)
+I/ImeTracker( 5933): id.washtrack.washtrack:fc8ee508: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5933): HASIL|BB-01|LULUS|masuk sebagai Aulia Rahma|Store di perangkat
+I/flutter ( 5933): HASIL|BB-02|LULUS|pesan: "Nomor/email atau kata sandi salah."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-03|LULUS|masuk sebagai Aulia Rahma (0812-3456-7890)|Store di perangkat
+I/flutter ( 5933): HASIL|BB-05|LULUS|akun dibuat dan masuk sebagai Uji Pendaftar|Store di perangkat
+I/flutter ( 5933): HASIL|BB-06|LULUS|pesan: "Nomor atau email ini sudah terdaftar."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-07|LULUS|pesan: "Nomor dan email tidak cocok dengan akun mana pun."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-08|LULUS|pesanan WT-20261210-006 dibuat, menunggu jemput, notifikasi kurir: 1|Store di perangkat
+I/flutter ( 5933): HASIL|BB-09|LULUS|pesan: "Pilih minimal satu barang satuan."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-10|LULUS|pesan: "Lengkapi alamat kos di profil dulu."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-11|LULUS|poin 2450 menjadi 1450|Store di perangkat
+I/flutter ( 5933): HASIL|BB-12|LULUS|poin kembali ke 2450, pesanan dibatalkan|Store di perangkat
+I/flutter ( 5933): HASIL|BB-13|LULUS|pesan: "Pesanan sudah diproses, tidak bisa dibatalkan."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-14|LULUS|total Rp20800 (subtotal 28000, diskon 4200, parfum 2000, voucher 5000)|Store di perangkat
+I/flutter ( 5933): HASIL|BB-15|LULUS|total Rp30600 (diskon 5400)|Store di perangkat
+I/flutter ( 5933): HASIL|BB-16|LULUS|total Rp57000 (subtotal 55000, diskon 0, parfum 2000)|Store di perangkat
+I/flutter ( 5933): HASIL|BB-17|LULUS|pesan: "Berat harus 0,5 sampai 50 kg."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-18|LULUS|pesan: "Berat harus 0,5 sampai 50 kg."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-19|LULUS|0,5 kg dan 50 kg diterima, tagihan Rp2975 dan Rp297500|Store di perangkat
+I/flutter ( 5933): HASIL|BB-20|LULUS|pesan: "Pesanan ini tidak menunggu timbangan."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-21|LULUS|pesan: "Pilih mesin cuci yang sedang kosong."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-22|LULUS|pesan: "Pilih pengering yang sedang kosong."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-23|LULUS|20 menit -> sisa 1199 detik; 30 menit -> sisa 1799 detik; 45 menit -> sisa 2699 detik; 60 menit -> sisa 3599 detik|Store di perangkat
+I/flutter ( 5933): HASIL|BB-24|LULUS|deterjen 12.00 L menjadi 11.88 L|Store di perangkat
+I/flutter ( 5933): HASIL|BB-25|LULUS|pesan: "Isi 1 sampai 500 liter."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-25|LULUS|pesan: "Isi 1 sampai 500 liter."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-25|LULUS|pesan: "Isi 1 sampai 500 liter."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-25|LULUS|penambahan 0, 0,5, dan 501 L ditolak; 1 L diterima (11.88 -> 12.88 L)|Store di perangkat
+I/flutter ( 5933): HASIL|BB-26|LULUS|pesan: "Pilih foto bukti pembayaran dulu."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-27|LULUS|status menunggu verifikasi, notifikasi kasir: 2|Store di perangkat
+I/flutter ( 5933): HASIL|BB-28|LULUS|pesan: "Tuliskan alasan penolakan."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-29|LULUS|status ditolak, alasan tersimpan|Store di perangkat
+I/flutter ( 5933): HASIL|BB-30|LULUS|status lunas, waktu bayar 2026-12-10 14:21:52.113301|Store di perangkat
+I/flutter ( 5933): HASIL|BB-31|LULUS|pesan: "Bayar saat diantar hanya untuk antar kurir."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-32|LULUS|pesan: "Tagihan belum lunas."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-33|LULUS|pesan: "Ambil foto bukti serah terima dulu."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-34|LULUS|pesan: "Terima pembayaran tunai sebelum menyerahkan."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-35|LULUS|pesan: "Bukti transfer masih diperiksa kasir."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-36|LULUS|total Rp23800, poin +238|Store di perangkat
+I/flutter ( 5933): HASIL|BB-37|LULUS|pesan: "Tuliskan kendalanya."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-38|LULUS|kendala tersimpan, notifikasi baru: 2 (mahasiswa: 6, kasir: 1)|Store di perangkat
+I/flutter ( 5933): HASIL|BB-39|LULUS|Calon KTM terverifikasi, notifikasi: 1|Store di perangkat
+I/flutter ( 5933): HASIL|BB-40|LULUS|pesanan WT-20261210-006 langsung diterima, tagihan Rp17500|Store di perangkat
+I/flutter ( 5933): HASIL|BB-41|LULUS|pesan: "Isi nama dan nomor HP yang valid."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-45|LULUS|hari: 8 transaksi/Rp287000, 7 hari: 34/Rp1233000, 30 hari: 144/Rp5563325|Store di perangkat
+I/flutter ( 5933): HASIL|BB-46|LULUS|laba Rp3093325 menjadi Rp3043325|Store di perangkat
+I/flutter ( 5933): HASIL|BB-47|LULUS|CSV 145 baris, header benar|Store di perangkat
+I/flutter ( 5933): HASIL|BB-48|LULUS|tarif baru 7500; tagihan lama WT-20261026-001 tetap Rp14000; pesanan aktif WT-20261210-001 tetap Rp26775|Store di perangkat
+I/flutter ( 5933): HASIL|BB-49|LULUS|pesan: "Tarif harus lebih dari 0 dan diskon 0 sampai 100%."|Store di perangkat
+I/flutter ( 5933): HASIL|BB-49|LULUS|pesan: "Tarif harus lebih dari 0 dan diskon 0 sampai 100%."|Store di perangkat
+I/flutter ( 5933): METRIK|json_data_seed_bytes|219809
+I/flutter ( 5933): METRIK|jumlah_pesanan_seed|214
+I/flutter ( 5933): METRIK|jumlah_pengguna_seed|4
+I/flutter ( 5933): HASIL|BB-50|LULUS|kunci sesi "s1", Store baru memuat Aulia Rahma|Store baru dari preferensi yang sama
+I/flutter ( 5933): 00:01 +1: verifikasi formulir dan pemindai
+I/track.washtrack( 5933): AssetManager2(0xb400007d2f670738) locale list changing from [] to [en-US]
+D/ProfileInstaller( 5933): Installing profile for id.washtrack.washtrack
+I/flutter ( 5933): HASIL|BB-04|LULUS|pesan "Wajib diisi" muncul 3 kali|UI: formulir pendaftaran
+I/ImeTracker( 5933): id.washtrack.washtrack:2d75e5b4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5933): show(ime(), fromIme=false)
+D/InsetsController( 5933): Setting requestedVisibleTypes to -1 (was -9)
+I/ImeTracker( 5933): id.washtrack.washtrack:ebecd128: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5933): show(ime(), fromIme=false)
+I/ImeTracker( 5933): id.washtrack.washtrack:ebecd128: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 5933): id.washtrack.washtrack:c30b4c71: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5933): show(ime(), fromIme=false)
+I/ImeTracker( 5933): id.washtrack.washtrack:c30b4c71: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 5933): id.washtrack.washtrack:967cb533: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5933): show(ime(), fromIme=false)
+I/ImeTracker( 5933): id.washtrack.washtrack:967cb533: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+W/RemoteInputConnectionImpl( 5933): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 5933): requestCursorUpdates on inactive InputConnection
+I/flutter ( 5933): HASIL|BB-02|LULUS|teks "Nomor/email atau kata sandi salah." tampil di layar|UI: layar login
+I/ImeTracker( 5933): id.washtrack.washtrack:5fa356b5: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5933): hide(ime(), fromIme=false)
+W/WindowOnBackDispatcher( 5933): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@e42b440
+D/InsetsController( 5933): Setting requestedVisibleTypes to -9 (was -1)
+D/CompatChangeReporter( 5933): Compat change id reported: 395521150; UID 10214; state: ENABLED
+I/flutter ( 5933): HASIL|BB-01|LULUS|masuk ke beranda mahasiswa|UI: layar login
+W/RemoteInputConnectionImpl( 5933): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 5933): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 5933): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 5933): requestCursorUpdates on inactive InputConnection
+I/ImeTracker( 5933): id.washtrack.washtrack:2d75e5b4: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/ImeTracker( 5933): id.washtrack.washtrack:a2b74c1d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 5933): id.washtrack.washtrack:a2b74c1d: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 5933): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{b2a6aa5 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/ImeTracker( 5933): id.washtrack.washtrack:84e48d91: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 5933): id.washtrack.washtrack:84e48d91: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 5933): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{b2a6aa5 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/flutter ( 5933): HASIL|BB-43|LULUS|pesan "Pesanan "WT-000000-999" tidak ditemukan." tampil|UI: layar pindai, isian manual
+I/ImeTracker( 5933): id.washtrack.washtrack:ccd421d8: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 5933): id.washtrack.washtrack:ccd421d8: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 5933): id.washtrack.washtrack:348bed57: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 5933): id.washtrack.washtrack:348bed57: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 5933): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{b2a6aa5 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/ImeTracker( 5933): id.washtrack.washtrack:773592db: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 5933): id.washtrack.washtrack:773592db: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 5933): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{b2a6aa5 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/flutter ( 5933): HASIL|BB-42|LULUS|kode WT-20261210-005 dikenali, pesanan ditemukan|UI: layar pindai, isian manual
+I/flutter ( 5933): RINGKASAN|55 lulus|0 gagal
+I/flutter ( 5933): 00:07 +2: (tearDownAll)
+I/ImeTracker( 5933): id.washtrack.washtrack:7e097700: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 5933): id.washtrack.washtrack:7e097700: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 5933): 00:08 +3: All tests passed!
+All tests passed.

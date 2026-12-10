@@ -13,7 +13,7 @@ export function createOutletService({ repos, notifier, clock }) {
       return repos.machines.byId(m.id);
     },
     addDetergent(liters) {
-      must(liters > 0 && liters <= 500, 'Isi 1 sampai 500 liter.');
+      must(liters >= 1 && liters <= 500, 'Isi 1 sampai 500 liter.');
       repos.settings.set('detergentLiters', repos.settings.detergent() + liters);
       announce(null);
       return repos.settings.detergent();

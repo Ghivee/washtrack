@@ -1,0 +1,70 @@
+Resolving dependencies...
+Downloading packages...
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  cupertino_ui 1.1.7 (1.1.8 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.12.0 (1.13.0 available)
+  petitparser 7.1.0 (7.3.0 available)
+  qr 3.0.3 (4.0.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  url_launcher_windows 3.1.6 (3.1.7 available)
+  uuid 4.6.0 (4.7.0 available)
+  vector_math 2.4.3 (2.4.4 available)
+  xml 7.1.0 (7.2.0 available)
+Got dependencies!
+12 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleDebug'...                             12.6s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...        1,248ms
+I/flutter ( 5704): The Dart VM service is listening on http://127.0.0.1:46429/89Jz4rGLUpU=/
+D/FlutterRenderer( 5704): Width is zero. 0,0
+D/FlutterRenderer( 5704): Width is zero. 0,0
+D/FlutterJNI( 5704): Sending viewport metrics to the engine.
+D/WindowLayoutComponentImpl( 5704): Register WindowLayoutInfoListener on Context=id.washtrack.washtrack.MainActivity@13638ac, of which baseContext=android.app.ContextImpl@fb277f1
+D/FlutterJNI( 5704): Sending viewport metrics to the engine.
+I/track.washtrack( 5704): Compiler allocated 5111KB to compile void android.view.ViewRootImpl.performTraversals()
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:63696/15qzzFVNj4k=/
+VMServiceFlutterDriver: Isolate found with number: 447220130779075
+VMServiceFlutterDriver: Isolate 447220130779075 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 5704): 00:00 +0: splash
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController( 5704): hide(ime(), fromIme=false)
+I/ImeTracker( 5704): id.washtrack.washtrack:5d5c57f1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5704): 00:01 +1: onboarding
+I/flutter ( 5704): 00:02 +2: login dan turunannya
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f67e518) locale list changing from [] to [en-US]
+D/ProfileInstaller( 5704): Installing profile for id.washtrack.washtrack
+I/flutter ( 5704): 00:04 +3: lupa sandi
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f686218) locale list changing from [] to [en-US]
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/flutter ( 5704): 00:05 +4: mahasiswa
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f6a5618) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:07 +5: mahasiswa detail
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f6aa758) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:09 +6: mahasiswa lain
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f6c5378) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:12 +7: mahasiswa info
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f6920b8) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:15 +8: mahasiswa tab lain
+I/flutter ( 5704): 00:17 +9: kasir
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f6890f8) locale list changing from [] to [en-US]
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f68b038) locale list changing from [] to [en-US]
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f6b0e78) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:21 +10: kasir label
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f691a78) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:22 +11: kasir tab lain
+I/flutter ( 5704): 00:25 +12: kasir mesin
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f69e8b8) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:27 +13: kurir
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f6c7f38) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:28 +14: kurir antar
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f67d258) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:32 +15: pemilik
+I/track.washtrack( 5704): AssetManager2(0xb400007d2f676e58) locale list changing from [] to [en-US]
+I/flutter ( 5704): 00:34 +16: (tearDownAll)
+I/flutter ( 5704): 00:34 +17: All tests passed!
+All tests passed.

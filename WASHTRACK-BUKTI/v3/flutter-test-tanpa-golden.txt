@@ -1,5 +1,5 @@
 00:00 +0: loading /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart
-00:00 +0: /Users/febriandoni/Ghifar/Washtrack/app/test/flow_test.dart: siklus penuh: pesan, jemput, timbang, proses, bayar, antar
+00:00 +0: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
 00:00 +1: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
 00:00 +2: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
 00:00 +3: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
@@ -19,112 +19,113 @@ Helvetica has no Unicode support see https://github.com/DavBfr/dart_pdf/wiki/Fon
 00:00 +9: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
 00:00 +10: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
 00:00 +11: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:01 +12: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:01 +13: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:01 +14: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:01 +15: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
-00:01 +16: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: register: target sentuh
-00:01 +17: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
+00:00 +12: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:00 +13: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:00 +14: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:00 +15: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: daftar akun baru lewat formulir
+00:00 +16: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: register: layar kecil dan teks besar tanpa overflow
+00:00 +17: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
 00:01 +18: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
 00:01 +19: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
 00:01 +20: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
 00:01 +21: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
 00:01 +22: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
 00:01 +23: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
-00:02 +24: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
-00:02 +25: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Beranda: kontras
-00:02 +26: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +27: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +28: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +29: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +30: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +31: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +32: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
-00:02 +33: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Profil: layar kecil dan teks besar tanpa overflow
-00:02 +34: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:02 +35: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +36: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +37: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +38: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +39: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +40: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +41: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +42: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
-00:03 +43: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: layar kecil dan teks besar tanpa overflow
-00:03 +44: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +45: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +46: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +47: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +48: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +49: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +50: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +51: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +52: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
-00:03 +53: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: layar kecil dan teks besar tanpa overflow
-00:03 +54: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: target sentuh
-00:04 +55: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: kontras
-00:04 +56: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: layar kecil dan teks besar tanpa overflow
-00:04 +57: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: target sentuh
-00:04 +58: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: kontras
-00:04 +59: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: layar kecil dan teks besar tanpa overflow
-00:04 +60: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: target sentuh
-00:04 +61: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: kontras
-00:04 +62: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: layar kecil dan teks besar tanpa overflow
-00:04 +63: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: target sentuh
-00:04 +64: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: kontras
-00:04 +65: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: layar kecil dan teks besar tanpa overflow
-00:04 +66: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: target sentuh
-00:04 +67: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: kontras
-00:04 +68: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: layar kecil dan teks besar tanpa overflow
-00:04 +69: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: target sentuh
-00:04 +70: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: kontras
-00:04 +71: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: layar kecil dan teks besar tanpa overflow
-00:05 +72: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: target sentuh
-00:05 +73: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: kontras
-00:05 +74: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: layar kecil dan teks besar tanpa overflow
-00:05 +75: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: target sentuh
-00:05 +76: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: kontras
-00:05 +77: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: layar kecil dan teks besar tanpa overflow
-00:05 +78: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: target sentuh
-00:05 +79: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: kontras
-00:05 +80: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: layar kecil dan teks besar tanpa overflow
-00:05 +81: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: target sentuh
-00:05 +82: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: kontras
-00:05 +83: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: layar kecil dan teks besar tanpa overflow
-00:05 +84: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: target sentuh
-00:05 +85: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: kontras
-00:05 +86: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: layar kecil dan teks besar tanpa overflow
-00:05 +87: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: target sentuh
-00:05 +88: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: kontras
-00:05 +89: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: layar kecil dan teks besar tanpa overflow
-00:06 +90: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: target sentuh
-00:06 +91: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: kontras
-00:06 +92: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: layar kecil dan teks besar tanpa overflow
-00:06 +93: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: target sentuh
-00:06 +94: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: kontras
-00:06 +95: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: layar kecil dan teks besar tanpa overflow
-00:06 +96: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: target sentuh
-00:06 +97: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: kontras
-00:06 +98: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: layar kecil dan teks besar tanpa overflow
-00:06 +99: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: target sentuh
-00:06 +100: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: kontras
-00:06 +101: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: layar kecil dan teks besar tanpa overflow
-00:06 +102: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: target sentuh
-00:06 +103: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: kontras
-00:06 +104: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: layar kecil dan teks besar tanpa overflow
-00:06 +105: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: target sentuh
-00:06 +106: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: kontras
-00:06 +107: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: layar kecil dan teks besar tanpa overflow
-00:06 +108: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: target sentuh
-00:06 +109: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: kontras
-00:06 +110: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: layar kecil dan teks besar tanpa overflow
-00:06 +111: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: target sentuh
-00:06 +112: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: kontras
-00:07 +113: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: layar kecil dan teks besar tanpa overflow
-00:07 +114: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: target sentuh
-00:07 +115: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: kontras
-00:07 +116: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: layar kecil dan teks besar tanpa overflow
-00:07 +117: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: target sentuh
-00:07 +118: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: kontras
-00:07 +119: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: (tearDownAll)
-00:07 +119: All tests passed!
+00:01 +24: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: lupa sandi, login salah, lalu keluar
+00:01 +25: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Beranda: target sentuh
+00:01 +26: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +27: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +28: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +29: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +30: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +31: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +32: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: mahasiswa: pesan satuan dengan voucher lalu batalkan
+00:01 +33: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_Notifikasi: kontras
+00:01 +34: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:01 +35: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +36: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +37: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +38: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +39: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +40: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +41: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +42: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +43: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: kasir: tolak bukti, verifikasi KTM, input walk-in
+00:02 +44: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: student_pay: layar kecil dan teks besar tanpa overflow
+00:02 +45: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +46: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +47: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +48: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +49: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +50: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +51: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +52: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +53: /Users/febriandoni/Ghifar/Washtrack/app/test/interaction_test.dart: pemilik: catat pengeluaran dan ubah tarif
+00:02 +54: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: layar kecil dan teks besar tanpa overflow
+00:02 +55: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: target sentuh
+00:02 +56: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: edit_profile: kontras
+00:02 +57: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: layar kecil dan teks besar tanpa overflow
+00:02 +58: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: target sentuh
+00:02 +59: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: faq: kontras
+00:02 +60: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: layar kecil dan teks besar tanpa overflow
+00:02 +61: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: target sentuh
+00:02 +62: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: terms: kontras
+00:03 +63: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: layar kecil dan teks besar tanpa overflow
+00:03 +64: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: target sentuh
+00:03 +65: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: about: kontras
+00:03 +66: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: layar kecil dan teks besar tanpa overflow
+00:03 +67: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: target sentuh
+00:03 +68: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Antrean: kontras
+00:03 +69: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: layar kecil dan teks besar tanpa overflow
+00:03 +70: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: target sentuh
+00:03 +71: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Input: kontras
+00:03 +72: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: layar kecil dan teks besar tanpa overflow
+00:03 +73: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: target sentuh
+00:03 +74: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Bayar: kontras
+00:03 +75: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: layar kecil dan teks besar tanpa overflow
+00:03 +76: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: target sentuh
+00:03 +77: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_Profil: kontras
+00:03 +78: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: layar kecil dan teks besar tanpa overflow
+00:03 +79: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: target sentuh
+00:03 +80: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_weigh: kontras
+00:03 +81: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: layar kecil dan teks besar tanpa overflow
+00:03 +82: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: target sentuh
+00:03 +83: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_process: kontras
+00:03 +84: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: layar kecil dan teks besar tanpa overflow
+00:03 +85: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: target sentuh
+00:03 +86: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_ready: kontras
+00:03 +87: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: layar kecil dan teks besar tanpa overflow
+00:04 +88: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: target sentuh
+00:04 +89: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_verify: kontras
+00:04 +90: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: layar kecil dan teks besar tanpa overflow
+00:04 +91: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: target sentuh
+00:04 +92: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: cashier_label: kontras
+00:04 +93: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: layar kecil dan teks besar tanpa overflow
+00:04 +94: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: target sentuh
+00:04 +95: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: machines: kontras
+00:04 +96: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: layar kecil dan teks besar tanpa overflow
+00:04 +97: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: target sentuh
+00:04 +98: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Jemput: kontras
+00:04 +99: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: layar kecil dan teks besar tanpa overflow
+00:04 +100: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: target sentuh
+00:04 +101: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Antar: kontras
+00:04 +102: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: layar kecil dan teks besar tanpa overflow
+00:04 +103: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: target sentuh
+00:04 +104: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_Riwayat: kontras
+00:04 +105: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: layar kecil dan teks besar tanpa overflow
+00:04 +106: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: target sentuh
+00:04 +107: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_pickup: kontras
+00:04 +108: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: layar kecil dan teks besar tanpa overflow
+00:04 +109: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: target sentuh
+00:04 +110: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: courier_delivery: kontras
+00:04 +111: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: layar kecil dan teks besar tanpa overflow
+00:04 +112: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: target sentuh
+00:04 +113: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Dasbor: kontras
+00:04 +114: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: layar kecil dan teks besar tanpa overflow
+00:04 +115: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: target sentuh
+00:04 +116: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_Laporan: kontras
+00:05 +117: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: layar kecil dan teks besar tanpa overflow
+00:05 +118: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: target sentuh
+00:05 +119: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: owner_prices: kontras
+00:05 +120: /Users/febriandoni/Ghifar/Washtrack/app/test/screens_test.dart: (tearDownAll)
+00:05 +120: All tests passed!

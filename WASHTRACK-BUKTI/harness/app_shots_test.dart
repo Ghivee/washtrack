@@ -17,6 +17,7 @@ import 'package:washtrack/owner.dart';
 import 'package:washtrack/seed.dart';
 import 'package:washtrack/store.dart';
 import 'package:washtrack/student.dart';
+import 'package:washtrack/sync/api_client.dart';
 
 late IntegrationTestWidgetsFlutterBinding binding;
 bool _converted = false;
@@ -94,7 +95,9 @@ void main() {
   });
 
   testWidgets('lupa sandi', (tester) async {
-    final store = await freshStore();
+    final store = Store(api: ApiClient('https://washtrack-production.up.railway.app'));
+    await store.load();
+    await store.finishOnboarding();
     await pumpApp(tester, store);
     await pushScreen(tester, const ForgotPasswordScreen());
     await capture(tester, 'ss-05-lupa-sandi');
@@ -137,6 +140,10 @@ void main() {
     await pumpApp(tester, store);
     await pushScreen(tester, const FaqScreen());
     await capture(tester, 'ss-14-faq');
+    final remoteStore = Store(api: ApiClient('https://washtrack-production.up.railway.app'));
+    await remoteStore.load();
+    await remoteStore.finishOnboarding();
+    await pumpApp(tester, remoteStore);
     await pushScreen(tester, const TermsScreen());
     await capture(tester, 'ss-15-ketentuan');
     await pushScreen(tester, const AboutScreen());

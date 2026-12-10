@@ -319,14 +319,11 @@ void main() {
 
     // BB-25
     await expectError('BB-25', 'Isi 1 sampai 500 liter.', 'Store di perangkat', () async => s.addDetergent(0));
+    await expectError('BB-25', 'Isi 1 sampai 500 liter.', 'Store di perangkat', () async => s.addDetergent(0.5));
     await expectError('BB-25', 'Isi 1 sampai 500 liter.', 'Store di perangkat', () async => s.addDetergent(501));
     final stokAwal = s.data.detergentLiters;
     s.addDetergent(1);
-    record('BB-25', s.data.detergentLiters == stokAwal + 1, 'penambahan 0 dan 501 L ditolak; 1 L diterima (${stokAwal.toStringAsFixed(2)} -> ${s.data.detergentLiters.toStringAsFixed(2)} L)', 'Store di perangkat');
-    // Pesan berbunyi "1 sampai 500 liter", tetapi syarat kode hanya liters > 0.
-    final stokSebelumSetengah = s.data.detergentLiters;
-    s.addDetergent(0.5);
-    print('TEMUAN|pesan_deterjen|pesan "Isi 1 sampai 500 liter." tetapi addDetergent(0.5) diterima: stok ${stokSebelumSetengah.toStringAsFixed(2)} -> ${s.data.detergentLiters.toStringAsFixed(2)} L');
+    record('BB-25', s.data.detergentLiters == stokAwal + 1, 'penambahan 0, 0,5, dan 501 L ditolak; 1 L diterima (${stokAwal.toStringAsFixed(2)} -> ${s.data.detergentLiters.toStringAsFixed(2)} L)', 'Store di perangkat');
 
     // BB-26, BB-27, BB-28, BB-29, BB-30
     final o26 = baru();
