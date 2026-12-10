@@ -20,7 +20,6 @@ jobs:
         run: |
           (cd server && BCRYPT_COST=4 DB_FILE=/tmp/e2e.db UPLOAD_DIR=/tmp/e2e-up node --disable-warning=ExperimentalWarning src/index.js &)
           sleep 3
-          sed -i "s#executable_path='/usr/bin/google-chrome', ##" e2e/web_e2e.py
           python3 e2e/web_e2e.py
   apk:
     runs-on: ubuntu-latest
@@ -31,7 +30,8 @@ jobs:
         with: { channel: stable }
       # Uji golden ("shot") bergantung pada anti-aliasing mesin; selisih 0,01–0,15% di runner
       # bukan kegagalan fungsi. Uji logika tetap dijalankan penuh di job ini.
-      - run: cd app && flutter pub get && flutter analyze && flutter test --exclude-tags shot
+      # Info lint (deprecation, print di folder tool) tidak menggagalkan build; error/warning tetap gagal.
+      - run: cd app && flutter pub get && flutter analyze --no-fatal-infos && flutter test --exclude-tags shot
       - name: Build APK yang terhubung ke server produksi
         run: cd app && flutter build apk --release --dart-define=API_URL=${{ vars.API_URL }}
       - uses: actions/upload-artifact@v4

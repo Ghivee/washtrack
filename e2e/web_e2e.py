@@ -5,6 +5,7 @@ import asyncio, os, sys, re
 from playwright.async_api import async_playwright, expect
 
 BASE = os.environ.get('BASE', 'http://localhost:8080')
+CHROME = os.environ.get('CHROME_PATH')
 OUT = sys.argv[1] if len(sys.argv) > 1 else '/tmp/e2e'
 os.makedirs(OUT, exist_ok=True)
 results = []
@@ -27,12 +28,15 @@ async def login_as(browser, label, viewport):
     await page.wait_for_selector('.auth')
     await page.get_by_role('button', name=label, exact=True).click()
     await page.wait_for_selector('.nav')
-    await page.wait_for_function("document.getElementById('live-label')?.textContent === 'Live'", timeout=5000)
+    await expect(page.locator('#live-label')).to_have_text('Live', timeout=5000)
     return ctx, page, errs
 
 async def main():
     async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        opts = {'args': ['--no-sandbox']}
+        if CHROME:
+            opts['executable_path'] = CHROME
+        b = await p.chromium.launch(**opts)
         desk = {'width': 1280, 'height': 800}
         mob = {'width': 390, 'height': 844}
         sctx, student, e1 = await login_as(b, 'Mahasiswa', mob)
