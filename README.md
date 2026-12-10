@@ -30,7 +30,7 @@ flutter build apk --release --dart-define=API_URL=https://washtrack.example.com
 
 ## Deploy ke server publik
 
-Web dan API berjalan sebagai satu layanan (Dockerfile di akar). Pilih salah satu:
+Web dan API berjalan sebagai satu layanan (Dockerfile di akar). Kontainer berjalan sebagai pengguna `node`; `docker-entrypoint.sh` mengambil alih volume `/data` milik root lalu menurunkan hak akses. Pilih salah satu:
 
 **Render.com** (paling singkat): New → Blueprint → pilih repo ini; `render.yaml` sudah menyiapkan disk 1 GB, health check `/api/health`, dan `JWT_SECRET` acak. Setelah hidup, buka `https://<nama>.onrender.com`. Catatan: `render.yaml` memakai `plan: starter` karena paket gratis tidak menyediakan disk persisten; pada paket gratis, SQLite akan kembali ke data awal setiap layanan dimulai ulang.
 
