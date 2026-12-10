@@ -1,0 +1,4 @@
+OK  aulia@contoh.test: 1 pengguna, 6 pesanan (4 bertagihan), 13 mesin, 5 notifikasi, 0 biaya, reguler 7000/kg
+OK  kasir@contoh.test: 4 pengguna, 213 pesanan (208 bertagihan), 13 mesin, 3 notifikasi, 0 biaya, reguler 7000/kg
+OK  kurir@contoh.test: 4 pengguna, 213 pesanan (208 bertagihan), 13 mesin, 3 notifikasi, 0 biaya, reguler 7000/kg
+OK  pemilik@contoh.test: 4 pengguna, 213 pesanan (208 bertagihan), 13 mesin, 0 notifikasi, 3 biaya, reguler 7000/kg

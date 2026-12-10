@@ -656,8 +656,21 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
           ),
           PasswordField('Kata sandi baru', _password, validator: passwordField),
           FilledButton(
-            onPressed: () {
+            onPressed: () async {
               if (!_form.currentState!.validate()) return;
+              final store = AppScope.of(context);
+              if (store.remote) {
+                final navigator = Navigator.of(context);
+                try {
+                  await store.resetPasswordRemote(_phone.text, _email.text, _password.text);
+                  if (!mounted) return;
+                  toast(context, 'Kata sandi diganti. Silakan masuk.');
+                  navigator.pop();
+                } on ActionError catch (e) {
+                  if (mounted) toast(context, e.message);
+                }
+                return;
+              }
               final ok = attempt(
                 context,
                 () => AppScope.of(context).resetPassword(_phone.text, _email.text, _password.text),

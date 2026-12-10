@@ -1,0 +1,6 @@
+== Uji APK di emulator, Thu 10 Dec 2026 12:51:43 WIB ==
+perangkat: sdk_gphone64_arm64 / Android 16 / API 36
+paket:     versionName=3.0.0
+server: {"status":"ok","time":"2026-12-10T05:51:45.713Z","version":"3.0.0","users":4,"orders":214}
+bukti layar: apk-login-publik.png (beranda mahasiswa memuat pesanan WT-20261210-010 dan WT-20261210-009 dari server)
+catatan: APK dipasang ulang dan data aplikasi dibersihkan sebelum masuk, sehingga alur login pertama benar-benar diuji.

@@ -11,7 +11,7 @@ import 'store.dart';
 import 'theme.dart';
 import 'ui.dart';
 
-const appVersion = '2.4.0';
+const appVersion = '3.0.0';
 
 class FaqScreen extends StatelessWidget {
   const FaqScreen({super.key});

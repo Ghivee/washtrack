@@ -135,7 +135,7 @@ class User {
     name: j['name'],
     phone: j['phone'],
     email: j['email'],
-    passwordHash: j['passwordHash'],
+    passwordHash: j['passwordHash'] ?? '',
     address: j['address'] ?? '',
     landmark: j['landmark'] ?? '',
     campus: j['campus'] ?? '',
@@ -454,8 +454,11 @@ class Notice {
     required this.kind,
     this.orderId,
     this.read = false,
+    this.id,
   });
 
+  /// ID dari server (null untuk notifikasi lokal).
+  final int? id;
   final String userId;
   final String title;
   final String body;
@@ -465,6 +468,7 @@ class Notice {
   bool read;
 
   Map<String, dynamic> toJson() => {
+    'id': id,
     'userId': userId,
     'title': title,
     'body': body,
@@ -475,6 +479,7 @@ class Notice {
   };
 
   factory Notice.fromJson(Map<String, dynamic> j) => Notice(
+    id: j['id'] as int?,
     userId: j['userId'],
     title: j['title'],
     body: j['body'],

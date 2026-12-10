@@ -9,3 +9,15 @@
 # Keluaran build Flutter (aturan rinci ada di app/.gitignore)
 app/build/
 app/.dart_tool/
+server/node_modules/
+server/data/
+.env
+
+# Folder sumber v3 hasil ekstrak zip (isinya sudah menyatu di repo)
+/WashTrack-v3-kode/
+
+# Artefak golden test (dibuat ulang setiap flutter test)
+app/test/failures/
+
+# Dokumen rubrik dari kampus
+/RubrikPenilaianLanjut.pdf

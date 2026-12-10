@@ -1,6 +1,7 @@
 /// State aplikasi dan seluruh aksi pesanan. Disimpan sebagai JSON di perangkat.
 library;
 
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
@@ -10,6 +11,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'domain.dart';
 import 'format.dart';
 import 'seed.dart';
+import 'sync/api_client.dart';
+import 'sync/sync_engine.dart';
 
 /// Kesalahan yang pesannya aman ditampilkan ke pengguna.
 class ActionError implements Exception {
@@ -74,14 +77,20 @@ class AppData {
 enum LoadState { loading, ready, failed }
 
 class Store extends ChangeNotifier {
-  Store({DateTime Function()? clock}) : now = clock ?? DateTime.now;
+  /// [api] diisi berarti mode server (offline-first dengan sinkronisasi); kosong berarti data lokal saja.
+  Store({DateTime Function()? clock, this.api}) : now = clock ?? DateTime.now;
 
   static const _dataKey = 'washtrack.data.v1';
+  static const _remoteDataKey = 'washtrack.remote.v1';
+  static const _accessKey = 'washtrack.access';
+  static const _refreshKey = 'washtrack.refresh';
   static const _sessionKey = 'washtrack.session';
   static const _onboardKey = 'washtrack.onboarded';
   static const detergentPerKg = 0.03;
 
   final DateTime Function() now;
+  final ApiClient? api;
+  SyncEngine? _sync;
   LoadState loadState = LoadState.loading;
   late AppData data;
   String? _userId;
@@ -90,15 +99,35 @@ class Store extends ChangeNotifier {
 
   User? get user => _userId == null ? null : data.users.where((u) => u.id == _userId).firstOrNull;
 
+  // Status sinkronisasi (mode server)
+
+  bool get remote => api != null;
+  int get pendingSync => _sync?.pending ?? 0;
+  bool get serverOnline => _sync?.online ?? true;
+  bool get realtimeLive => _sync?.realtime ?? false;
+  String? get syncError => _sync?.lastError;
+
+  void clearSyncError() {
+    _sync?.lastError = null;
+    notifyListeners();
+  }
+
+  /// Mengambil data terbaru dari server sekarang (tarik untuk menyegarkan).
+  Future<void> syncNow() async => _sync?.sync();
+
   Future<void> load() async {
     loadState = LoadState.loading;
     notifyListeners();
     try {
       final prefs = _prefs = await SharedPreferences.getInstance();
-      final raw = prefs.getString(_dataKey);
-      data = raw == null ? seedData(now()) : AppData.fromJson(jsonDecode(raw) as Map<String, dynamic>);
-      if (raw == null) await _persist();
-      _userId = prefs.getString(_sessionKey);
+      if (remote) {
+        await _loadRemote(prefs);
+      } else {
+        final raw = prefs.getString(_dataKey);
+        data = raw == null ? seedData(now()) : AppData.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+        if (raw == null) await _persist();
+        _userId = prefs.getString(_sessionKey);
+      }
       onboarded = prefs.getBool(_onboardKey) ?? false;
       loadState = LoadState.ready;
     } catch (e, s) {
@@ -112,14 +141,137 @@ class Store extends ChangeNotifier {
   void refresh() => notifyListeners();
 
   Future<void> resetData() async {
-    await _prefs?.remove(_dataKey);
-    await _prefs?.remove(_sessionKey);
+    _sync?.stop();
+    await _sync?.clear();
+    for (final k in [_dataKey, _remoteDataKey, _sessionKey, _accessKey, _refreshKey]) {
+      await _prefs?.remove(k);
+    }
     await load();
   }
 
   Future<void> _persist() async {
-    await _prefs?.setString(_dataKey, jsonEncode(data.toJson()));
+    await _prefs?.setString(remote ? _remoteDataKey : _dataKey, jsonEncode(data.toJson()));
   }
+
+  // Mode server
+
+  AppData _emptyData() =>
+      AppData(users: [], orders: [], machines: [], notices: [], expenses: [], prices: PriceList());
+
+  Future<void> _loadRemote(SharedPreferences prefs) async {
+    final client = api!;
+    final raw = prefs.getString(_remoteDataKey);
+    try {
+      data = raw == null ? _emptyData() : AppData.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    } catch (_) {
+      data = _emptyData();
+    }
+    client
+      ..accessToken = prefs.getString(_accessKey)
+      ..refreshToken = prefs.getString(_refreshKey)
+      ..onTokensChanged = _saveTokens
+      ..onSessionExpired = _sessionExpired;
+    _userId = client.hasSession ? prefs.getString(_sessionKey) : null;
+    final engine = _sync = SyncEngine(
+      api: client,
+      storage: _PrefsStorage(prefs),
+      onSnapshot: _applySnapshot,
+      onChange: notifyListeners,
+    );
+    await engine.restore();
+    if (_userId != null) engine.start();
+  }
+
+  bool _rememberSession = true;
+
+  void _saveTokens() {
+    final prefs = _prefs;
+    final client = api;
+    if (prefs == null || client == null || !_rememberSession) return;
+    final a = client.accessToken;
+    final r = client.refreshToken;
+    if (a != null) prefs.setString(_accessKey, a);
+    if (r != null) prefs.setString(_refreshKey, r);
+  }
+
+  void _sessionExpired() {
+    _sync?.stop();
+    _userId = null;
+    _prefs?.remove(_sessionKey);
+    _prefs?.remove(_accessKey);
+    _prefs?.remove(_refreshKey);
+    notifyListeners();
+  }
+
+  /// Data dari server menggantikan data lokal (server adalah sumber kebenaran).
+  Future<void> _applySnapshot(Map<String, dynamic> snap) async {
+    final fixed = {
+      ...snap,
+      'users': [
+        for (final u in snap['users'] as List) {'passwordHash': '', ...(u as Map<String, dynamic>)},
+      ],
+    };
+    data = AppData.fromJson(fixed);
+    await _persist();
+    notifyListeners();
+  }
+
+  /// Menerapkan balasan login/registrasi dari server lalu memuat data pengguna.
+  Future<void> _enterSession(Map<String, dynamic> auth, bool remember) async {
+    _rememberSession = remember;
+    final id = (auth['user'] as Map<String, dynamic>)['id'] as String;
+    _sync?.stop();
+    if (_userId != id) await _sync?.clear();
+    _saveTokens();
+    if (!remember) {
+      await _prefs?.remove(_accessKey);
+      await _prefs?.remove(_refreshKey);
+    }
+    _userId = id;
+    // start() juga mengosongkan _stopped; tanpa itu sync() langsung kembali dan snapshot tidak pernah diambil.
+    _sync!.start();
+    await _sync!.sync();
+    if (user == null) {
+      _sync!.stop();
+      _userId = null;
+      throw const ActionError('Tidak dapat memuat data dari server. Periksa koneksi lalu coba lagi.');
+    }
+    if (remember) {
+      await _prefs?.setString(_sessionKey, id);
+    } else {
+      await _prefs?.remove(_sessionKey);
+    }
+    notifyListeners();
+  }
+
+  /// Menambah perintah ke antrean sinkronisasi (mode server); tidak berbuat apa-apa pada mode lokal.
+  void _push(
+    String method,
+    String path, {
+    Map<String, dynamic>? body,
+    String? photoPath,
+    String? localOrderId,
+  }) {
+    final engine = _sync;
+    if (engine == null) return;
+    unawaited(
+      engine.enqueue(
+        Command(
+          key: engine.newKey(),
+          method: method,
+          path: path,
+          body: body,
+          photoPath: photoPath,
+          localOrderId: localOrderId,
+        ),
+      ),
+    );
+  }
+
+  static Map<String, int> _itemsJson(Map<UnitItem, int> items) => {
+    for (final e in items.entries)
+      if (e.value > 0) e.key.name: e.value,
+  };
 
   void _commit() {
     _persist();
@@ -143,6 +295,14 @@ class Store extends ChangeNotifier {
   }
 
   Future<void> login(String id, String password, {bool remember = true}) async {
+    if (remote) {
+      try {
+        await _enterSession(await api!.login(id.trim(), password), remember);
+      } on ApiException catch (e) {
+        throw ActionError(e.message);
+      }
+      return;
+    }
     final u = findByLogin(id);
     if (u == null || u.passwordHash != hashPassword(password)) {
       throw const ActionError('Nomor/email atau kata sandi salah.');
@@ -157,6 +317,17 @@ class Store extends ChangeNotifier {
   }
 
   Future<void> logout() async {
+    if (remote) {
+      // Kirim dulu perubahan yang masih tertahan, lalu cabut sesi di server.
+      await _sync?.sync();
+      _sync?.stop();
+      await api!.logout();
+      await _sync?.clear();
+      data = _emptyData();
+      for (final k in [_remoteDataKey, _accessKey, _refreshKey]) {
+        await _prefs?.remove(k);
+      }
+    }
     _userId = null;
     await _prefs?.remove(_sessionKey);
     notifyListeners();
@@ -170,6 +341,24 @@ class Store extends ChangeNotifier {
     required String address,
     required String landmark,
   }) async {
+    if (remote) {
+      try {
+        await _enterSession(
+          await api!.register({
+            'name': name.trim(),
+            'phone': phone.trim(),
+            'email': email.trim(),
+            'password': password,
+            'address': address.trim(),
+            'landmark': landmark.trim(),
+          }),
+          true,
+        );
+      } on ApiException catch (e) {
+        throw ActionError(e.message);
+      }
+      return;
+    }
     if (findByLogin(email) != null || findByLogin(phone) != null) {
       throw const ActionError('Nomor atau email ini sudah terdaftar.');
     }
@@ -186,6 +375,15 @@ class Store extends ChangeNotifier {
     data.users.add(u);
     _commit();
     await login(u.email, password);
+  }
+
+  /// Mode server: pencocokan nomor dan email dilakukan oleh server.
+  Future<void> resetPasswordRemote(String phone, String email, String newPassword) async {
+    try {
+      await api!.resetPassword(phone.trim(), email.trim(), newPassword);
+    } on ApiException catch (e) {
+      throw ActionError(e.message);
+    }
   }
 
   void resetPassword(String phone, String email, String newPassword) {
@@ -218,11 +416,23 @@ class Store extends ChangeNotifier {
       ..email = email.trim()
       ..address = address?.trim() ?? u.address
       ..landmark = landmark?.trim() ?? u.landmark;
+    _push(
+      'PATCH',
+      '/api/me',
+      body: {
+        'name': u.name,
+        'phone': u.phone,
+        'email': u.email,
+        'address': u.address,
+        'landmark': u.landmark,
+      },
+    );
     _commit();
   }
 
   void setOnline(bool value) {
     user!.online = value;
+    _push('PUT', '/api/me/online', body: {'online': value});
     _commit();
   }
 
@@ -234,6 +444,7 @@ class Store extends ChangeNotifier {
       'Diskon mahasiswa ${data.prices.studentDiscountPct}% aktif untuk akunmu.',
       NoticeKind.status,
     );
+    _push('POST', '/api/users/$userId/verify');
     _commit();
   }
 
@@ -241,8 +452,14 @@ class Store extends ChangeNotifier {
 
   User? userById(String? id) => data.users.where((u) => u.id == id).firstOrNull;
 
-  Order? orderById(String id) =>
-      data.orders.where((o) => o.id.toUpperCase() == id.trim().toUpperCase()).firstOrNull;
+  Order? orderById(String id) {
+    final key = id.trim().toUpperCase();
+    final hit = data.orders.where((o) => o.id.toUpperCase() == key).firstOrNull;
+    if (hit != null) return hit;
+    // Layar yang masih memegang ID sementara tetap menemukan pesanannya setelah server memberi ID resmi.
+    final alias = _sync?.serverIdFor(id.trim());
+    return alias == null ? null : data.orders.where((o) => o.id == alias).firstOrNull;
+  }
 
   /// Terbaru lebih dulu.
   List<Order> ordersWhere(bool Function(Order) test) =>
@@ -337,6 +554,20 @@ class Store extends ChangeNotifier {
       NoticeKind.courier,
       o.id,
     );
+    _push(
+      'POST',
+      '/api/orders',
+      localOrderId: o.id,
+      body: {
+        'service': service.name,
+        'perfume': perfume.name,
+        'note': o.note,
+        'courierPickup': courierPickup,
+        'courierDelivery': courierDelivery,
+        'items': _itemsJson(items),
+        'useVoucher': useVoucher,
+      },
+    );
     _commit();
     return o;
   }
@@ -376,6 +607,22 @@ class Store extends ChangeNotifier {
     );
     _applyWeight(o, weightKg);
     data.orders.add(o);
+    _push(
+      'POST',
+      '/api/orders/walk-in',
+      localOrderId: o.id,
+      body: {
+        'name': o.customerName,
+        'phone': o.customerPhone,
+        'address': o.address,
+        'service': service.name,
+        'perfume': perfume.name,
+        'note': o.note,
+        'weightKg': service == ServiceType.satuan ? 0 : weightKg,
+        'courierDelivery': courierDelivery,
+        'items': _itemsJson(items),
+      },
+    );
     _commit();
     return o;
   }
@@ -390,12 +637,14 @@ class Store extends ChangeNotifier {
       NoticeKind.courier,
     );
     _notifyRole(Role.cashier, 'Perlu ditimbang', '${o.customerName}, ${o.id}', NoticeKind.status, o.id);
+    _push('POST', '/api/orders/${o.id}/pickup');
     _commit();
   }
 
   void weigh(Order o, double weightKg) {
     _require(o.needsWeighing, 'Pesanan ini tidak menunggu timbangan.');
     _applyWeight(o, weightKg);
+    _push('POST', '/api/orders/${o.id}/weigh', body: {'weightKg': o.service == ServiceType.satuan ? 0 : weightKg});
     _commit();
   }
 
@@ -452,6 +701,11 @@ class Store extends ChangeNotifier {
     if (next == Stage.siap && o.courierDelivery) {
       _notifyRole(Role.courier, 'Siap diantar', '${o.customerName}, ${o.id}', NoticeKind.courier, o.id);
     }
+    _push(
+      'POST',
+      '/api/orders/${o.id}/advance',
+      body: {if (machineId != null && needed != null) 'machineId': machineId, 'minutes': minutes},
+    );
     _commit();
   }
 
@@ -470,6 +724,7 @@ class Store extends ChangeNotifier {
     );
     _require(o.payStatus == PayStatus.lunas, 'Tagihan belum lunas.');
     _complete(o);
+    _push('POST', '/api/orders/${o.id}/handover');
     _commit();
   }
 
@@ -484,6 +739,12 @@ class Store extends ChangeNotifier {
     o.deliveryPhotoPath = photoPath;
     o.deliveryIssue = null;
     _complete(o);
+    _push(
+      'POST',
+      '/api/orders/${o.id}/delivery',
+      body: {'cashReceived': cashReceived},
+      photoPath: photoPath,
+    );
     _commit();
   }
 
@@ -492,6 +753,7 @@ class Store extends ChangeNotifier {
     o.deliveryIssue = issue.trim();
     _notifyStudent(o, 'Pengantaran terkendala', issue.trim(), NoticeKind.courier);
     _notifyRole(Role.cashier, 'Kendala antar ${o.id}', issue.trim(), NoticeKind.courier, o.id);
+    _push('POST', '/api/orders/${o.id}/delivery-issue', body: {'issue': issue.trim()});
     _commit();
   }
 
@@ -499,6 +761,7 @@ class Store extends ChangeNotifier {
     _require(o.canCancel, 'Pesanan sudah diproses, tidak bisa dibatalkan.');
     o.cancelled = true;
     if (o.useVoucher) userById(o.studentId)?.points += Bill.voucherPoints;
+    _push('POST', '/api/orders/${o.id}/cancel');
     _commit();
   }
 
@@ -520,6 +783,7 @@ class Store extends ChangeNotifier {
       NoticeKind.bill,
       o.id,
     );
+    _push('POST', '/api/orders/${o.id}/proof', body: {'method': method.name}, photoPath: proofPath);
     _commit();
   }
 
@@ -533,12 +797,14 @@ class Store extends ChangeNotifier {
       ..payMethod = PayMethod.cod
       ..payStatus = PayStatus.belum
       ..rejectReason = null;
+    _push('POST', '/api/orders/${o.id}/cod');
     _commit();
   }
 
   void approvePayment(Order o) {
     _require(o.payStatus == PayStatus.menunggu, 'Tidak ada bukti yang menunggu.');
     _markPaid(o, o.payMethod ?? PayMethod.transfer);
+    _push('POST', '/api/orders/${o.id}/payment/approve');
     _commit();
   }
 
@@ -549,6 +815,7 @@ class Store extends ChangeNotifier {
       ..payStatus = PayStatus.ditolak
       ..rejectReason = reason.trim();
     _notifyStudent(o, 'Bukti bayar ditolak', reason.trim(), NoticeKind.bill);
+    _push('POST', '/api/orders/${o.id}/payment/reject', body: {'reason': reason.trim()});
     _commit();
   }
 
@@ -556,6 +823,7 @@ class Store extends ChangeNotifier {
     _require(o.bill != null && !o.cancelled, 'Tagihan belum terbit.');
     _require(o.payStatus != PayStatus.lunas, 'Tagihan sudah lunas.');
     _markPaid(o, PayMethod.tunai);
+    _push('POST', '/api/orders/${o.id}/payment/cash');
     _commit();
   }
 
@@ -578,18 +846,21 @@ class Store extends ChangeNotifier {
   void toggleMaintenance(Machine m) {
     _require(orderOnMachine(m.id) == null, 'Mesin sedang dipakai.');
     m.maintenance = !m.maintenance;
+    _push('POST', '/api/machines/${m.id}/maintenance');
     _commit();
   }
 
   void addDetergent(double liters) {
     _require(liters > 0 && liters <= 500, 'Isi 1 sampai 500 liter.');
     data.detergentLiters += liters;
+    _push('POST', '/api/outlet/detergent', body: {'liters': liters});
     _commit();
   }
 
   void addExpense(String label, int amount) {
     _require(label.trim().isNotEmpty && amount > 0, 'Isi keterangan dan nominal.');
     data.expenses.add(Expense(label.trim(), amount, now()));
+    _push('POST', '/api/outlet/expenses', body: {'label': label.trim(), 'amount': amount});
     _commit();
   }
 
@@ -599,6 +870,7 @@ class Store extends ChangeNotifier {
       'Tarif harus lebih dari 0 dan diskon 0 sampai 100%.',
     );
     data.prices = p;
+    _push('PUT', '/api/outlet/prices', body: p.toJson());
     _commit();
   }
 
@@ -606,11 +878,13 @@ class Store extends ChangeNotifier {
     for (final n in myNotices) {
       n.read = true;
     }
+    _push('POST', '/api/notices/read-all');
     _commit();
   }
 
   void markRead(Notice n) {
     n.read = true;
+    if (n.id != null) _push('POST', '/api/notices/${n.id}/read');
     _commit();
   }
 
@@ -648,6 +922,19 @@ class Store extends ChangeNotifier {
     for (final u in data.users.where((u) => u.role == role)) {
       _notify(u.id, title, body, kind, orderId);
     }
+  }
+}
+
+class _PrefsStorage implements SyncStorage {
+  _PrefsStorage(this._prefs);
+  final SharedPreferences _prefs;
+
+  @override
+  Future<String?> read(String key) async => _prefs.getString(key);
+
+  @override
+  Future<void> write(String key, String value) async {
+    await _prefs.setString(key, value);
   }
 }
 

@@ -1,0 +1,321 @@
+openapi: 3.0.3
+info:
+  title: WashTrack API
+  version: 3.0.0
+  description: |
+    REST API WashTrack (laundry kampus). Dipakai bersama oleh klien web dan aplikasi Android Flutter.
+    Autentikasi: JWT access token (15 menit) di header Authorization Bearer, ditambah refresh token berotasi.
+    Permintaan yang mengubah data menerima header Idempotency-Key agar aman diulang dari antrean offline.
+    Pembaruan real-time: WebSocket /ws?token=<access token>, pesan {"type":"changed"} memicu GET /api/sync.
+servers:
+  - url: /api
+components:
+  securitySchemes:
+    bearer: { type: http, scheme: bearer, bearerFormat: JWT }
+  parameters:
+    id: { name: id, in: path, required: true, schema: { type: string } }
+    idem: { name: Idempotency-Key, in: header, required: false, schema: { type: string, maxLength: 80 } }
+  responses:
+    Error:
+      description: Galat berformat {error:{code,message}}. 400/422 validasi, 401 tidak berwenang, 403 peran salah, 404, 409 konflik keadaan.
+      content: { application/json: { schema: { type: object, properties: { error: { type: object, properties: { code: { type: string }, message: { type: string } } } } } } }
+security: [{ bearer: [] }]
+paths:
+  /health:
+    get:
+      summary: "Cek kesehatan layanan"
+      description: 'Peran: -'
+      security: []
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /auth/login:
+    post:
+      summary: "Masuk dengan nomor HP atau email"
+      description: 'Peran: -'
+      security: []
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: login (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /auth/register:
+    post:
+      summary: "Daftar akun mahasiswa"
+      description: 'Peran: -'
+      security: []
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: register (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /auth/refresh:
+    post:
+      summary: "Tukar refresh token (rotasi, deteksi pemakaian ulang)"
+      description: 'Peran: -'
+      security: []
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: refresh (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /auth/logout:
+    post:
+      summary: "Cabut refresh token"
+      description: 'Peran: -'
+      security: []
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: refresh (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /auth/reset-password:
+    post:
+      summary: "Atur ulang sandi (cocokkan HP dan email)"
+      description: 'Peran: -'
+      security: []
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: reset (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /me:
+    get:
+      summary: "Profil pengguna saat ini"
+      description: 'Peran: semua'
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+    patch:
+      summary: "Ubah profil"
+      description: 'Peran: semua'
+      parameters: [{ $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: profile (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /me/online:
+    put:
+      summary: "Status online kurir"
+      description: 'Peran: courier'
+      parameters: [{ $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: online (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /sync:
+    get:
+      summary: "Snapshot data sesuai peran (sumber sinkronisasi web dan mobile)"
+      description: 'Peran: semua'
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders:
+    get:
+      summary: "Daftar pesanan (mahasiswa: miliknya)"
+      description: 'Peran: semua'
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+    post:
+      summary: "Buat pesanan (Idempotency-Key)"
+      description: 'Peran: student'
+      parameters: [{ $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: order (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/walk-in:
+    post:
+      summary: "Pesanan walk-in"
+      description: 'Peran: cashier'
+      parameters: [{ $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: walkIn (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}:
+    get:
+      summary: "Detail pesanan"
+      description: 'Peran: semua'
+      parameters: [{ $ref: '#/components/parameters/id' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/pickup:
+    post:
+      summary: "Konfirmasi jemput"
+      description: 'Peran: courier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/weigh:
+    post:
+      summary: "Timbang dan terbitkan tagihan"
+      description: 'Peran: cashier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: weigh (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/advance:
+    post:
+      summary: "Majukan tahap (mesin dan durasi)"
+      description: 'Peran: cashier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: advance (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/handover:
+    post:
+      summary: "Serahkan ke pelanggan (ambil sendiri)"
+      description: 'Peran: cashier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/delivery:
+    post:
+      summary: "Konfirmasi antar (foto serah terima)"
+      description: 'Peran: courier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: delivery (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/delivery-issue:
+    post:
+      summary: "Laporkan kendala antar"
+      description: 'Peran: courier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: issue (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/cancel:
+    post:
+      summary: "Batalkan pesanan"
+      description: 'Peran: student'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/proof:
+    post:
+      summary: "Unggah bukti transfer (JPEG/PNG, maks 2 MB)"
+      description: 'Peran: student'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: proof (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/cod:
+    post:
+      summary: "Pilih bayar di tempat"
+      description: 'Peran: student'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/payment/approve:
+    post:
+      summary: "Setujui bukti bayar"
+      description: 'Peran: cashier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/payment/reject:
+    post:
+      summary: "Tolak bukti bayar"
+      description: 'Peran: cashier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: reject (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /orders/{id}/payment/cash:
+    post:
+      summary: "Terima tunai"
+      description: 'Peran: cashier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /users/{id}/verify:
+    post:
+      summary: "Verifikasi KTM mahasiswa"
+      description: 'Peran: cashier'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /machines/{id}/maintenance:
+    post:
+      summary: "Ubah status perawatan mesin"
+      description: 'Peran: cashier, owner'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /outlet/detergent:
+    post:
+      summary: "Tambah stok deterjen"
+      description: 'Peran: cashier, owner'
+      parameters: [{ $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: detergent (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /outlet/expenses:
+    post:
+      summary: "Catat pengeluaran"
+      description: 'Peran: owner'
+      parameters: [{ $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: expense (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /outlet/prices:
+    put:
+      summary: "Ubah tarif"
+      description: 'Peran: owner'
+      parameters: [{ $ref: '#/components/parameters/idem' }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, description: 'Skema zod: prices (server/src/http/middleware.js)' } } } }
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /notices/read-all:
+    post:
+      summary: "Tandai semua notifikasi dibaca"
+      description: 'Peran: semua'
+      parameters: [{ $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /notices/{id}/read:
+    post:
+      summary: "Tandai satu notifikasi dibaca"
+      description: 'Peran: semua'
+      parameters: [{ $ref: '#/components/parameters/id' }, { $ref: '#/components/parameters/idem' }]
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /reports/summary:
+    get:
+      summary: "Ringkasan laporan (period=day|week|month)"
+      description: 'Peran: owner'
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /reports/trend:
+    get:
+      summary: "Tren pendapatan harian"
+      description: 'Peran: owner'
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }
+  /reports/export.csv:
+    get:
+      summary: "Ekspor laporan CSV"
+      description: 'Peran: owner'
+      responses:
+        '200': { description: OK }
+        '4XX': { $ref: '#/components/responses/Error' }

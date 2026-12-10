@@ -1,0 +1,17 @@
+PASS empat peran masuk dan terhubung WebSocket (Live) 
+PASS mahasiswa membuat pesanan dari formulir web 
+PASS kurir menerima pesanan baru secara real-time (tanpa muat ulang) 
+PASS kasir menimbang; tagihan terbit 
+PASS mahasiswa menerima notifikasi tagihan real-time (badge muncul) 
+PASS aturan bisnis server tampil di UI (berat 0,4 kg ditolak) 
+PASS dasbor pemilik memuat laporan dari API 
+PASS tanpa overflow horizontal di ponsel (mahasiswa) 
+PASS tanpa overflow horizontal di ponsel (kurir) 
+PASS API menolak permintaan tanpa token (401) 401
+PASS logout menghapus sesi 
+PASS tanpa error konsol (mahasiswa) 
+PASS tanpa error konsol (kasir) 
+PASS tanpa error konsol (kurir) 
+PASS tanpa error konsol (pemilik) 
+
+15/15 lulus

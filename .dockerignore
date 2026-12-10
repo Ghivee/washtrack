@@ -1,0 +1,8 @@
+**/node_modules
+server/data
+app
+dist
+screenshots
+design
+WASHTRACK-BUKTI
+e2e

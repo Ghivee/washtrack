@@ -1,0 +1,19 @@
+== APK 3.0.0 (setelah perbaikan login) ==
+-rw-r--r--@ 1 febriandoni  staff  72483318 10 Dec 12:51 dist/WashTrack-3.0.0-semua-hp.apk
+byte=72483318
+aeb8b67916a4d6d0fb2ea7073062106c55f096ee46008dc4d4e63162035255af  dist/WashTrack-3.0.0-semua-hp.apk
+
+== badging ==
+package: name='id.washtrack.washtrack' versionCode='1' versionName='3.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.CAMERA'
+uses-permission: name='id.washtrack.washtrack.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+application-label:'WashTrack'
+application-label-af:'WashTrack'
+application-label-am:'WashTrack'
+
+== API_URL di libapp.so ==
+lib/arm64-v8a/libapp.so: https://suggests-nickname-reasoning-flu.trycloudflare.com…C
+lib/armeabi-v7a/libapp.so: https://suggests-nickname-reasoning-flu.trycloudflare.com
+lib/x86_64/libapp.so: https://suggests-nickname-reasoning-flu.trycloudflare.com…C

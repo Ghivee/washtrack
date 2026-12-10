@@ -1,0 +1,11 @@
+PASS login mendapat access dan refresh token
+PASS sandi salah ditolak dengan 401 dan pesan Indonesia (Nomor/email atau kata sandi salah.)
+PASS Idempotency-Key: pengulangan tidak membuat pesanan ganda (WT-20261210-007)
+PASS kasir menerima pesan real-time "changed"
+PASS access token rusak -> refresh otomatis -> data tetap terbaca
+PASS berat 0,4 kg ditolak server (Pesanan ini tidak menunggu timbangan.)
+PASS RBAC: mahasiswa tidak boleh menimbang (403)
+PASS jaringan putus dikenali (status 0)
+PASS refresh token dicabut setelah logout
+
+Semua lulus

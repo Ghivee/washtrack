@@ -1,0 +1,22 @@
+# Alternatif Fly.io: fly launch --no-deploy, fly volumes create data --size 1, fly secrets set JWT_SECRET=$(openssl rand -hex 32), fly deploy
+app = "washtrack"
+primary_region = "sin"
+[build]
+  dockerfile = "Dockerfile"
+[env]
+  PORT = "8080"
+  NODE_ENV = "production"
+  DB_FILE = "/data/washtrack.db"
+  UPLOAD_DIR = "/data/uploads"
+[[mounts]]
+  source = "data"
+  destination = "/data"
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"
+  min_machines_running = 1
+  [[http_service.checks]]
+    path = "/api/health"
+    interval = "30s"
+    timeout = "5s"

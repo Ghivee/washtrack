@@ -10,6 +10,7 @@ import 'courier.dart';
 import 'domain.dart';
 import 'owner.dart';
 import 'store.dart';
+import 'sync/api_client.dart';
 import 'student.dart';
 import 'theme.dart';
 
@@ -21,7 +22,7 @@ void main() {
     ], await rootBundle.loadString('assets/fonts/OFL.txt'));
   });
   SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-  runApp(WashTrackApp(store: Store()..load()));
+  runApp(WashTrackApp(store: Store(api: kApiUrl.isEmpty ? null : ApiClient(kApiUrl))..load()));
 }
 
 class WashTrackApp extends StatefulWidget {
@@ -72,7 +73,8 @@ class _WashTrackAppState extends State<WashTrackApp> {
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
       navigatorKey: _navigator,
-      builder: (context, child) => MediaQuery.withClampedTextScaling(maxScaleFactor: 1.4, child: child!),
+      builder: (context, child) =>
+          MediaQuery.withClampedTextScaling(maxScaleFactor: 1.4, child: SyncFrame(child: child!)),
       home: const _Root(),
     ),
   );
@@ -100,5 +102,48 @@ class _Root extends StatelessWidget {
           Role.owner => OwnerShell(key: ValueKey(user.id)),
         };
     }
+  }
+}
+
+/// Pita status di atas layar: menampilkan kondisi offline, jumlah perubahan yang menunggu dikirim,
+/// dan alasan bila server menolak sebuah perubahan. Hanya muncul pada mode server.
+class SyncFrame extends StatelessWidget {
+  const SyncFrame({super.key, required this.child});
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final store = AppScope.of(context);
+    if (!store.remote || store.loadState != LoadState.ready || store.user == null) return child;
+    final error = store.syncError;
+    final String? message = error ??
+        (!store.serverOnline
+            ? 'Offline. ${store.pendingSync} perubahan akan dikirim saat tersambung.'
+            : null);
+    if (message == null) return child;
+    return Column(
+      children: [
+        Material(
+          color: error != null ? const Color(0xFFFDE7E7) : const Color(0xFFFFF1CC),
+          child: SafeArea(
+            bottom: false,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+              child: Row(
+                children: [
+                  Icon(error != null ? Icons.error_outline : Icons.cloud_off, size: 18, color: const Color(0xFF2B1B26)),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(message, style: const TextStyle(color: Color(0xFF2B1B26), fontSize: 13)),
+                  ),
+                  if (error != null) TextButton(onPressed: store.clearSyncError, child: const Text('Tutup')),
+                ],
+              ),
+            ),
+          ),
+        ),
+        Expanded(child: MediaQuery.removePadding(context: context, removeTop: true, child: child)),
+      ],
+    );
   }
 }

@@ -1,0 +1,7 @@
+Thu 10 Dec 2026 12:43:47 WIB
+GET /api/health
+{"status":"ok","time":"2026-12-10T05:43:48.774Z","version":"3.0.0","users":4,"orders":213}
+GET / (kode, byte)
+200 789
+GET /api/openapi.yaml (kode, byte)
+200 14111

@@ -1,0 +1,12 @@
+PASS offline: 2 perintah tertahan di antrean (pending=2)
+PASS offline: antrean tersimpan ke penyimpanan
+PASS antrean dipulihkan setelah mulai ulang
+PASS online: antrean terkirim semua (pending=0, error=null)
+PASS pesanan offline ada di server dengan ID dari server (WT-20261210-008)
+PASS ID sementara dipetakan: pembatalan terkirim ke pesanan yang benar
+PASS perintah ditolak server tidak memacetkan antrean (Pesanan tidak ditemukan.)
+PASS kunci idempotensi sama: hanya satu pesanan (jumlah=1)
+PASS foto bukti terunggah dan diunduh sebagai berkas lokal (/var/folders/q3/6j5vv8356td5x9nt4z5gx15m0000gn/T/washtrack_foto/0783749a-1a31-4d5a-8d70-35c05a56a84a.png)
+(catatan: WT-20261210-008 dipakai sebagai pesanan uji)
+
+Semua lulus

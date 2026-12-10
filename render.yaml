@@ -1,0 +1,13 @@
+# Blueprint Render.com: web + API satu layanan, disk persisten untuk SQLite dan foto.
+services:
+  - type: web
+    name: washtrack
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk: { name: washtrack-data, mountPath: /data, sizeGB: 1 }
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: SEED, value: "true" }
+      - { key: CORS_ORIGINS, value: "*" }
