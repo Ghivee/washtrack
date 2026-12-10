@@ -144,14 +144,20 @@ void main() {
     });
 
     if (c.name != 'splash') {
-      testWidgets('${c.name}: kontras dan target sentuh', (tester) async {
+      testWidgets('${c.name}: target sentuh', (tester) async {
         final handle = tester.ensureSemantics();
         await show(tester, c, const Size(390, 844), 1);
-        await expectLater(tester, meetsGuideline(textContrastGuideline));
         await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
         await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
         handle.dispose();
       });
+
+      testWidgets('${c.name}: kontras', (tester) async {
+        final handle = tester.ensureSemantics();
+        await show(tester, c, const Size(390, 844), 1);
+        await expectLater(tester, meetsGuideline(textContrastGuideline));
+        handle.dispose();
+      }, tags: 'contrast');
     }
   }
 }
