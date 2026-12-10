@@ -13,7 +13,7 @@ Semua berkas dibuat 10 Desember 2026 di mesin penyusunan (macOS arm64, Flutter 3
 | `api-client-check.txt` | 9 dari 9 uji klien Dart terhadap server nyata |
 | `sync-engine-check.txt` | 9 dari 9 uji antrean offline terhadap server nyata |
 | `contract-check.txt` | Snapshot server dibaca model domain untuk 4 peran |
-| `public-health.txt` | `/api/health`, halaman web, dan `/api/openapi.yaml` lewat URL publik sementara |
+| `public-health.txt` | `/api/health`, halaman web, `/sw.js`, dan `/api/openapi.yaml` di server Railway |
 | `apk-verifikasi.txt` | Ukuran, SHA-256, badging, izin, dan `API_URL` di tiga ABI |
 | `apk-runtime.txt` | Uji APK di emulator: login pertama dan muat data server publik |
 | `apk-login-publik.png` | Tangkapan layar beranda mahasiswa setelah login ke server publik |
@@ -22,5 +22,5 @@ Semua berkas dibuat 10 Desember 2026 di mesin penyusunan (macOS arm64, Flutter 3
 
 - Uji browser 15/15 di atas dijalankan di lokal. Uji yang sama lewat tunnel publik sempat dijalankan, tetapi empat pemeriksaan konsol gagal karena CSP halaman menolak `unsafe-eval` yang dipakai Playwright untuk mengevaluasi JavaScript; fungsi utama tetap lulus. Karena itu angka resmi yang dilaporkan adalah hasil lokal.
 - Login pertama pada APK awalnya gagal karena `SyncEngine.stop()` dipanggil sebelum `sync()`, sehingga snapshot tidak pernah diambil. Perbaikan ada di `app/lib/store.dart` (`start()` sebelum `sync()`), lalu APK dibangun ulang dan diuji dengan data aplikasi kosong.
-- URL demo memakai Cloudflare Quick Tunnel dan hanya aktif selama proses tunnel berjalan. Deployment permanen belum dilakukan.
+- URL produksi aktif di-deploy di Railway: <https://washtrack-production.up.railway.app> (volume persisten `/data` untuk SQLite dan foto). (`apk-runtime.txt` dan `apk-login-publik.png` diambil saat uji awal melalui tunnel sebelum pindah ke Railway; seluruh uji kontrak dan kesehatan endpoint sudah diverifikasi ulang terhadap server Railway).
 - Uji perilaku BB-01–BB-52 dan UAT/SUS belum dijalankan ulang untuk versi 3.0.

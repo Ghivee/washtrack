@@ -57,7 +57,7 @@ Setelah URL publik ada:
 | APK 3.0.0 | 72,5 MB, versionName `3.0.0`, INTERNET + CAMERA, `API_URL` tertanam |
 | APK di emulator API 36 | Login pertama dan muat data dari server publik berhasil |
 
-Demo publik sementara (Cloudflare Quick Tunnel) yang dipakai saat verifikasi: <https://suggests-nickname-reasoning-flu.trycloudflare.com>. Alamat ini hanya hidup selama proses tunnel berjalan dan bukan deployment permanen. Deployment permanen belum dilakukan karena tidak ada akun hosting pada lingkungan penyusunan; langkahnya ada di atas. Bukti mentah ada di `WASHTRACK-BUKTI/v3/`.
+Deployment permanen aktif di Railway: <https://washtrack-production.up.railway.app> (volume persisten `/data` untuk SQLite dan `/data/uploads`, health check `/api/health`). Bukti mentah ada di `WASHTRACK-BUKTI/v3/`.
 
 ## Keamanan singkat
 Sandi di-hash bcrypt; access token 15 menit, refresh token berotasi dan disimpan sebagai hash (pemakaian ulang token curian mencabut semua sesi); peran dibaca dari database, bukan dari token; semua input divalidasi zod; foto divalidasi dari isinya (magic bytes) dan hanya bisa dibuka dengan token; rate limit umum dan login; helmet/CSP; query SQL berparameter.

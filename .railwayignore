@@ -1,0 +1,14 @@
+**/node_modules
+server/data
+app
+dist
+screenshots
+design
+WASHTRACK-BUKTI
+e2e
+WashTrack-v3-kode
+*.zip
+.git
+.playwright-mcp
+*.pdf
+WASHTRACK-*.md
