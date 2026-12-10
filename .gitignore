@@ -1,0 +1,11 @@
+# Artefak sistem dan perkakas
+.DS_Store
+.playwright-mcp/
+
+# Arsip dan dokumen di akar proyek (tidak diunggah)
+*.zip
+/WASHTRACK-*.md
+
+# Keluaran build Flutter (aturan rinci ada di app/.gitignore)
+app/build/
+app/.dart_tool/

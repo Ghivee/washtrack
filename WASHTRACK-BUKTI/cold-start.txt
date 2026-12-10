@@ -1,0 +1,26 @@
+# Cold start: id.washtrack.washtrack, APK release arm64-v8a, emulator washtrack36 (API 36), 2026-12-10 01:40:32 WIB
+# Metode: adb shell am force-stop; tunggu 3 s; adb shell am start -W; ulang 3 kali
+--- percobaan 1 ---
+Starting: Intent { cmp=id.washtrack.washtrack/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: id.washtrack.washtrack/.MainActivity
+TotalTime: 493
+WaitTime: 497
+Complete
+--- percobaan 2 ---
+Starting: Intent { cmp=id.washtrack.washtrack/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: id.washtrack.washtrack/.MainActivity
+TotalTime: 411
+WaitTime: 414
+Complete
+--- percobaan 3 ---
+Starting: Intent { cmp=id.washtrack.washtrack/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: id.washtrack.washtrack/.MainActivity
+TotalTime: 446
+WaitTime: 451
+Complete

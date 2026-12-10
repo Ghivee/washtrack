@@ -1,0 +1,9 @@
+Running Gradle task 'assembleRelease'...                           13.6s
+✓ Built build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk (22.3MB)
+✓ Built build/app/outputs/flutter-apk/app-arm64-v8a-release.apk (26.2MB)
+✓ Built build/app/outputs/flutter-apk/app-x86_64-release.apk (28.5MB)
+EXIT=
+-rw-r--r--@ 1 febriandoni  staff  26164509  3 Dec 01:01 build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+-rw-r--r--@ 1 febriandoni  staff  22296463  3 Dec 01:01 build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
+-rw-r--r--@ 1 febriandoni  staff  71287162  3 Dec 01:01 build/app/outputs/flutter-apk/app-release.apk
+-rw-r--r--@ 1 febriandoni  staff  28458264  3 Dec 01:01 build/app/outputs/flutter-apk/app-x86_64-release.apk

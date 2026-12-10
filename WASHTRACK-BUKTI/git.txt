@@ -1,0 +1,6 @@
+# Pemeriksaan riwayat Git, 2026-12-10 01:43:37 WIB
+$ git -C ~/Ghifar/Washtrack log --oneline -3
+fatal: not a git repository (or any of the parent directories): .git
+
+$ find . -maxdepth 2 -name .git
+(tidak ada keluaran = tidak ada folder .git)

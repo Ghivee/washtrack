@@ -1,0 +1,156 @@
+# Bukti verifikasi klaim kode (grep apa adanya, lib/*.dart), 2026-12-10 01:46:25 WIB
+
+## K-01/K-02/K-03 berat dan tahap
+402:  void _applyWeight(Order o, double weightKg) {
+403-    if (o.service == ServiceType.satuan) {
+404-      _require(o.items.values.any((v) => v > 0), 'Belum ada barang satuan.');
+405-    } else {
+406-      _require(weightKg >= 0.5 && weightKg <= 50, 'Berat harus 0,5 sampai 50 kg.');
+407-      o.weightKg = weightKg;
+408-    }
+409-    o.bill = estimate(o, weightKg);
+410-    _enter(o, Stage.diterima);
+411-    _notifyStudent(
+412-      o,
+413-      'Tagihan terbit: ${rupiah(o.total)}',
+414-      '${o.quantityLabel} untuk ${o.id}. Bayar lewat halaman pesanan.',
+415-      NoticeKind.bill,
+416-    );
+417-  }
+418-
+419-  /// Memindahkan pesanan ke tahap berikutnya di outlet.
+420-  void advance(Order o, {String? machineId, int minutes = 45}) {
+
+## K-04 deterjen
+584:  void addDetergent(double liters) {
+585-    _require(liters > 0 && liters <= 500, 'Isi 1 sampai 500 liter.');
+586-    data.detergentLiters += liters;
+587-    _commit();
+588-  }
+
+## K-05 tarif
+596:  void savePrices(PriceList p) {
+597-    _require(
+598-      p.regulerPerKg > 0 && p.expressPerKg > 0 && p.studentDiscountPct >= 0 && p.studentDiscountPct <= 100,
+599-      'Tarif harus lebih dari 0 dan diskon 0 sampai 100%.',
+600-    );
+601-    data.prices = p;
+602-    _commit();
+603-  }
+
+## K-06 penerima notifikasi per peran
+647:  void _notifyRole(Role role, String title, String body, NoticeKind kind, String orderId) {
+648-    for (final u in data.users.where((u) => u.role == role)) {
+649-      _notify(u.id, title, body, kind, orderId);
+650-    }
+651-  }
+652-}
+
+## K-07 reset data hanya di layar gagal muat
+31:class LoadErrorScreen extends StatelessWidget {
+lib/auth.dart:54:                    await store.resetData();
+lib/store.dart:114:  Future<void> resetData() async {
+
+## K-08 voucher
+223:  static const voucherPoints = 1000;
+224:  static const voucherValue = 5000;
+243:      voucher: useVoucher ? voucherValue : 0,
+
+## K-09 poin selesai
+632:    userById(o.studentId)?.points += o.total ~/ 100;
+
+## K-10 diskon mahasiswa
+152:    this.studentDiscountPct = 15,
+238:    final discount = studentDiscount ? (subtotal * prices.studentDiscountPct / 100).round() : 0;
+
+## K-11 penyimpanan lokal
+79:  static const _dataKey = 'washtrack.data.v1';
+98:      final raw = prefs.getString(_dataKey);
+115:    await _prefs?.remove(_dataKey);
+121:    await _prefs?.setString(_dataKey, jsonEncode(data.toJson()));
+
+## K-12 tidak ada klien HTTP di lib
+(tidak ada hasil)
+satu-satunya impor eksternal untuk membuka aplikasi lain:
+9:import 'package:url_launcher/url_launcher.dart';
+
+## K-13 tahap
+17:enum Stage {
+18-  dibuat('Pesanan Dibuat', 'Dibuat'),
+19-  diterima('Diterima & Ditimbang', 'Diterima'),
+20-  pencucian('Pencucian', 'Cuci'),
+21-  pengeringan('Pengeringan', 'Kering'),
+22-  setrika('Setrika & Lipat', 'Setrika'),
+23-  siap('Siap Diantar / Diambil', 'Siap'),
+24-  selesai('Selesai', 'Selesai');
+25-
+26-  const Stage(this.label, this.short);
+
+## K-14 laporan
+18:class Summary {
+49:class DayPoint {
+56:List<DayPoint> dailyTrend(AppData data, DateTime now, {int days = 7}) => [
+70:String reportCsv(Summary s) {
+
+## K-15 pesan validasi
+148:      throw const ActionError('Nomor/email atau kata sandi salah.');
+174:      throw const ActionError('Nomor atau email ini sudah terdaftar.');
+194:      throw const ActionError('Nomor dan email tidak cocok dengan akun mana pun.');
+214:    if (clash) throw const ActionError('Nomor atau email dipakai akun lain.');
+305:      throw const ActionError('Pilih minimal satu barang satuan.');
+308:      throw const ActionError('Lengkapi alamat kos di profil dulu.');
+312:        throw const ActionError('Poin belum cukup untuk voucher.');
+357:      throw const ActionError('Isi nama dan nomor HP yang valid.');
+360:      throw const ActionError('Alamat wajib untuk pengantaran kurir.');
+384:    _require(o.needsPickup, 'Pesanan ini tidak menunggu jemputan.');
+397:    _require(o.needsWeighing, 'Pesanan ini tidak menunggu timbangan.');
+404:      _require(o.items.values.any((v) => v > 0), 'Belum ada barang satuan.');
+406:      _require(weightKg >= 0.5 && weightKg <= 50, 'Berat harus 0,5 sampai 50 kg.');
+421:    _require(
+429:      _require(
+467:    _require(
+471:    _require(o.payStatus == PayStatus.lunas, 'Tagihan belum lunas.');
+477:    _require(o.needsDelivery, 'Pesanan ini tidak menunggu pengantaran.');
+478:    _require(photoPath != null, 'Ambil foto bukti serah terima dulu.');
+479:    _require(o.payStatus != PayStatus.menunggu, 'Bukti transfer masih diperiksa kasir.');
+481:      _require(cashReceived, 'Terima pembayaran tunai sebelum menyerahkan.');
+491:    _require(issue.trim().isNotEmpty, 'Tuliskan kendalanya.');
+499:    _require(o.canCancel, 'Pesanan sudah diproses, tidak bisa dibatalkan.');
+508:    _require(o.bill != null && !o.cancelled, 'Tagihan belum terbit.');
+509:    _require(o.payStatus != PayStatus.lunas, 'Tagihan sudah lunas.');
+510:    _require(proofPath != null, 'Pilih foto bukti pembayaran dulu.');
+527:    _require(o.courierDelivery, 'Bayar saat diantar hanya untuk antar kurir.');
+528:    _require(
+540:    _require(o.payStatus == PayStatus.menunggu, 'Tidak ada bukti yang menunggu.');
+546:    _require(o.payStatus == PayStatus.menunggu, 'Tidak ada bukti yang menunggu.');
+547:    _require(reason.trim().isNotEmpty, 'Tuliskan alasan penolakan.');
+556:    _require(o.bill != null && !o.cancelled, 'Tagihan belum terbit.');
+557:    _require(o.payStatus != PayStatus.lunas, 'Tagihan sudah lunas.');
+579:    _require(orderOnMachine(m.id) == null, 'Mesin sedang dipakai.');
+585:    _require(liters > 0 && liters <= 500, 'Isi 1 sampai 500 liter.');
+591:    _require(label.trim().isNotEmpty && amount > 0, 'Isi keterangan dan nominal.');
+597:    _require(
+619:  void _require(bool ok, String message) {
+
+## K-16 deterjen per kg
+82:  static const detergentPerKg = 0.03;
+440:      final left = data.detergentLiters - o.weightKg! * detergentPerKg;
+
+## K-17 cetak
+lib/cashier.dart:478:                await Printing.layoutPdf(onLayout: (_) => labelPdf(o), format: roll58, name: 'label-${o.id}');
+lib/orders.dart:416:                    () async => Printing.sharePdf(bytes: await receiptPdf(o), filename: '${o.id}.pdf'),
+lib/orders.dart:425:                : () => _run(() => Printing.layoutPdf(onLayout: (_) => receiptPdf(o), name: o.id)),
+lib/orders.dart:435:const roll58 = PdfPageFormat(58 * PdfPageFormat.mm, double.infinity, marginAll: 3 * PdfPageFormat.mm);
+lib/orders.dart:458:      pageFormat: roll58,
+lib/orders.dart:490:      pageFormat: roll58,
+lib/owner.dart:332:            () async => Printing.sharePdf(bytes: await reportPdf(s), filename: 'laporan-washtrack.pdf'),
+
+## K-18 pemindai dan jalur isian manual
+9:/// Memanggil [onCode] dengan ID pesanan yang benar-benar ada.
+11:  const ScanView({super.key, required this.onCode});
+12:  final ValueChanged<String> onCode;
+19:  final _camera = MobileScannerController(detectionSpeed: DetectionSpeed.noDuplicates);
+38:    widget.onCode(order.id);
+50:          child: MobileScanner(
+52:            onDetect: (capture) {
+103:    body: ScanView(onCode: (id) => Navigator.pop(context, id)),
